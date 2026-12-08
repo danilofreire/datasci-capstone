@@ -1,0 +1,389 @@
+---
+title: DATASCI 498RW - Quantitative Sciences Capstone
+subtitle: Lecture 02 - Managing a data science project with a partner
+author:
+  - name: Danilo Freire
+    orcid: 0000-0002-4712-6810
+    email: danilo.freire@emory.edu
+    affiliations: "Department of Data and Decision Sciences <br> Emory University"
+format:
+  clean-revealjs:
+    self-contained: false
+    footer: "[Lecture 02](https://danilofreire.github.io/datasci-capstone/lectures/lecture-02/02-managing-projects.html)"
+transition: slide
+transition-speed: default
+scrollable: true
+revealjs-plugins:
+  - fontawesome
+  - multimodal
+editor:
+  render-on-save: true
+---
+
+# Managing a project with a partner {background-color="#1B3A6B"}
+
+## Lecture overview
+
+:::{style="margin-top: 50px; font-size: 30px; line-height: 2.2;"}
+:::{.columns}
+:::{.column width="50%"}
+- [1. Working with a partner]{.alert}
+- [2. The first partner meeting]{.alert}
+- [3. Roles in practice]{.alert}
+- [4. How a message gets sent]{.alert}
+:::
+
+:::{.column width="50%"}
+- [5. Organising the team's work]{.alert}
+- [6. Risks and the road to pre-registration]{.alert}
+- [7. Charter work session]{.alert}
+:::
+:::
+:::
+
+# Working with a partner {background-color="#1B3A6B"}
+
+## What a partner project is like
+
+:::{style="margin-top: 50px; font-size: 27px;"}
+:::{.columns}
+:::{.column width="55%"}
+- The partner knows the community well
+- They are busy, and the project is one of many tasks
+- They will not use our jargon. [Write for them, not for me]{.alert}
+- Answers take days, so [ask early and in writing]{.alert}
+- [Plans change.]{.alert} Record what changed and why
+:::
+
+:::{.column width="45%"}
+:::{style="background: rgba(27, 58, 107, 0.08); padding: 18px; border-radius: 10px; font-size: 24px;"}
+[What the partner needs from us]{.alert}
+
+- Clear questions, all sent together in one email
+- Short, regular updates
+- No surprises before a send
+- Results they can act on
+:::
+:::
+:::
+:::
+
+## From the partner's goal to a research question
+
+:::{style="margin-top: 40px; display: flex; justify-content: center; font-size: 25px;"}
+| [Step]{.alert} | [Example]{.alert} |
+|:---------------|:------------------|
+| Partner's goal | "We want more people active in the DSci group" |
+| Measurable outcome | Posts or replies per member in the two weeks after a message |
+| Something we can change | Who sends the message, or how it is framed |
+| Research question | Does a message from a fellow alumnus raise replies more than one from the department? |
+:::
+
+:::{style="margin-top: 30px; font-size: 25px;"}
+- Each step needs the partner's agreement, especially the outcome
+- We only pick outcomes the partner can see and share
+:::
+
+# The first partner meeting {background-color="#1B3A6B"}
+
+## What we need to learn at the first meeting
+
+:::{style="margin-top: 50px; font-size: 26px;"}
+:::{.columns}
+:::{.column width="50%"}
+[The group]{.alert}
+
+- How many members, and how many alumni and students
+- How active they are today
+- What has been tried already
+
+[The data]{.alert}
+
+- Which engagement measures the platform records
+- How we receive the data, and how often
+:::
+
+:::{.column width="50%"}
+[The messages]{.alert}
+
+- Email, group posts or both
+- Who approves the text, and how long it takes
+- How the interns send to a list of members
+
+[The calendar]{.alert}
+
+- Dates to avoid (exams, holidays, other campaigns)
+- When the partner wants results
+:::
+:::
+:::
+
+## Running a good partner meeting
+
+:::{style="margin-top: 50px; font-size: 27px;"}
+:::{.columns}
+:::{.column width="55%"}
+- Send an agenda [two days before]{.alert}
+- One person chairs, one person takes notes
+- Ask the questions that block our work first
+- End with who does what, and by when
+- Send a written summary the [same day]{.alert}
+:::
+
+:::{.column width="45%"}
+:::{style="background: rgba(27, 58, 107, 0.08); padding: 18px; border-radius: 10px; font-size: 24px;"}
+[Your turn]{.alert}
+
+- 10 minutes as a team
+- Draft the agenda for our first meeting
+- Rank your questions by how much they block us
+- We merge them into one list
+:::
+:::
+:::
+:::
+
+# Roles in practice {background-color="#1B3A6B"}
+
+## Who does what in the experiment
+
+:::{style="margin-top: 30px; display: flex; justify-content: center; font-size: 23px;"}
+| [Task]{.alert} | [Team]{.alert} | [Partner]{.alert} | [Interns]{.alert} |
+|:---------------|:--:|:--:|:--:|
+| Choose the question and outcome | Proposes | Agrees | |
+| Write the message versions | Drafts | Approves | |
+| Randomly assign members | Does it | | |
+| Send the messages | | | Send exactly as assigned |
+| Export engagement data | | Shares | May export |
+| Analyse and report | Does it | Receives | |
+:::
+
+:::{style="margin-top: 25px; font-size: 24px;"}
+- Interns run the group. They are not part of the team, even if you know them from class
+- They never choose who gets which message
+:::
+
+## Our team roles in a normal week
+
+:::{style="margin-top: 40px; display: flex; justify-content: center; font-size: 24px;"}
+| [Role]{.alert} | [A typical week]{.alert} |
+|:-----|:-----------------|
+| Project lead | Sets the agenda, updates the task board, checks deadlines |
+| Partner liaison | Sends questions and updates, logs every partner decision |
+| Analysis lead | Reviews code, owns the randomisation script |
+| White paper lead | Keeps the paper outline in step with the decisions |
+| Presentations lead | Prepares slides for check-ins, keeps a figure folder |
+:::
+
+:::{style="margin-top: 25px; font-size: 24px;"}
+- Everyone codes and writes. The role adds work
+- If the liaison is away, the project lead covers
+:::
+
+# How a message gets sent {background-color="#1B3A6B"}
+
+## From design to send: the hand-off
+
+:::{style="margin-top: 40px; font-size: 26px; line-height: 1.9;"}
+1. The team agrees the design and outcome with the partner
+2. The partner approves the final text of every version
+3. The analysis lead randomises members with a [fixed seed]{.alert}
+4. The liaison sends the interns one file: member, version, send date
+5. The interns send and return a [send log]{.alert}
+6. The team checks the log against the assignment
+:::
+
+## Keeping the randomisation clean
+
+:::{style="margin-top: 50px; font-size: 26px;"}
+:::{.columns}
+:::{.column width="55%"}
+- The script and seed live in our private repository
+- Assignment happens [once]{.alert}, before any send
+- Nobody moves a member to another version
+- Interns see versions, not our hypotheses
+- Problems go in the log. We never fix them quietly
+:::
+
+:::{.column width="45%"}
+:::{style="background: rgba(200, 50, 50, 0.08); padding: 18px; border-radius: 10px; font-size: 24px;"}
+[What breaks an experiment]{.alert}
+
+- Someone sends version B "to the active people"
+- A member gets two versions
+- A send is delayed for one group only
+- We drop people after seeing the results
+:::
+:::
+:::
+:::
+
+# Organising the team's work {background-color="#1B3A6B"}
+
+## One private repository for the project
+
+:::{style="margin-top: 40px; font-size: 26px;"}
+:::{.columns}
+:::{.column width="50%"}
+```{.bash}
+project/
+├── README.md
+├── docs/
+│   ├── charter.md
+│   ├── decision-log.md
+│   └── partner-notes/
+├── code/
+├── data/        # partner data only
+├── output/
+└── paper/
+```
+:::
+
+:::{.column width="50%"}
+- Private repository, shared with me
+- Partner data only in `data/` or Emory storage
+- [Issues]{.alert} for tasks, each with an owner and a date
+- A [project board]{.alert}: to do, doing, review, done
+- Pull requests, reviewed by a teammate
+:::
+:::
+:::
+
+## The decision log
+
+:::{style="margin-top: 40px; display: flex; justify-content: center; font-size: 23px;"}
+| [Date]{.alert} | [Decision]{.alert} | [Who decided]{.alert} | [Why]{.alert} |
+|:-----|:---------|:---------|:----|
+| 20 Jan | Primary outcome is replies in 14 days | Team and partner | The platform records replies |
+| 27 Jan | Two versions, not four | Team | The group is small |
+| 3 Feb | Messages go by email | Partner | Group posts reach too few members |
+:::
+
+:::{style="margin-top: 30px; font-size: 25px;"}
+- Example entries only. The partner has not confirmed any of these
+- The liaison updates it after every partner contact
+- It feeds the progress reports and the white paper
+:::
+
+## A weekly routine
+
+:::{style="margin-top: 50px; font-size: 27px;"}
+:::{.columns}
+:::{.column width="55%"}
+- [Monday]{.alert}: 10-minute stand-up. Done, next, blocked
+- [Wednesday]{.alert}: work session on the hardest task
+- [Friday]{.alert}: the liaison sends the partner a short update
+- Notes and decisions go in the repository, not in chats
+:::
+
+:::{.column width="45%"}
+:::{style="background: rgba(27, 58, 107, 0.08); padding: 18px; border-radius: 10px; font-size: 24px;"}
+[A weekly update]{.alert}
+
+- What we did
+- What we need from you
+- What comes next
+- Five lines is enough
+:::
+:::
+:::
+:::
+
+# Risks and the road to pre-registration {background-color="#1B3A6B"}
+
+## What could go wrong, and what we would do
+
+:::{style="margin-top: 30px; display: flex; justify-content: center; font-size: 23px;"}
+| [Risk]{.alert} | [Early sign]{.alert} | [Response]{.alert} |
+|:-----|:-----------|:---------|
+| Group too small for the design | Member count from the partner | Fewer versions, one outcome |
+| Data arrive late or not at all | No export by week 4 | Agree a fallback measure early |
+| Approval takes weeks | No reply to drafts | Send drafts early, set a deadline |
+| Send slips past spring break | Week 7 without a send | Shorter follow-up window |
+| A send goes wrong | Send log differs from assignment | Log it, report it, do not rerun |
+:::
+
+:::{style="margin-top: 25px; font-size: 24px;"}
+- Add your own risks to the charter
+:::
+
+## Working back from the pre-registration
+
+:::{style="margin-top: 40px; display: flex; justify-content: center; font-size: 26px;"}
+| [Week]{.alert} | [Dates]{.alert} | [What we need]{.alert} |
+|:------|:------|:-------------|
+| 1 | 11-15 Jan | Charter, first meeting, list of questions |
+| 2-3 | 18-29 Jan | Group size, measures and data access confirmed |
+| 4 | 1-5 Feb | Message versions drafted, power analysis |
+| 5 | 8-12 Feb | Draft plan to the partner and me |
+| 6 | 15-19 Feb | Pre-registration due 19 Feb (to be confirmed) |
+:::
+
+:::{style="margin-top: 25px; font-size: 24px;"}
+- Each step waits on the one before, so delays add up
+:::
+
+# Charter work session {background-color="#1B3A6B"}
+
+## Your turn: draft the charter
+
+:::{style="margin-top: 40px; font-size: 26px;"}
+:::{.columns}
+:::{.column width="55%"}
+:::{style="line-height: 1.9;"}
+1. Agree who holds each role
+2. Set a meeting time outside class
+3. Choose one channel and a reply time
+4. Decide how you split and review work
+5. Write how you will handle conflict
+6. List three risks and your response
+:::
+:::
+
+:::{.column width="45%"}
+:::{style="background: rgba(27, 58, 107, 0.08); padding: 18px; border-radius: 10px; font-size: 24px;"}
+[Today]{.alert}
+
+- 30 minutes as a team
+- Put it in `docs/charter.md`
+- I visit each role in turn
+- Due [Friday 15 January]{.alert}
+:::
+:::
+:::
+:::
+
+# What we should do next {background-color="#1B3A6B"}
+
+## Next class: Wednesday 20 January
+### Lecture 03: Designing experiments on a social platform
+
+:::{style="margin-top: 50px; font-size: 26px;"}
+:::{.columns}
+:::{.column width="50%"}
+[Today in brief]{.alert}
+
+- Turn the partner's goal into one question
+- The liaison is the only route to the partner and interns
+- The team randomises. The interns send as assigned
+- Log decisions and risks in the repository
+:::
+
+:::{.column width="50%"}
+:::{style="background: rgba(27, 58, 107, 0.08); padding: 18px; border-radius: 10px; font-size: 24px;"}
+[Before Wednesday]{.alert}
+
+:::{style="line-height: 1.9;"}
+1. Submit the charter by [Friday 15 January]{.alert}
+2. Set up the private repository and invite me
+3. Liaison: send the partner our meeting agenda
+4. No class on Monday 18 January (MLK Day)
+:::
+:::
+:::
+:::
+:::
+
+# Questions? {background-color="#1B3A6B"}
+
+# Thank you very much! {background-color="#1B3A6B"}

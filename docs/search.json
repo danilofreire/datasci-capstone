@@ -18,7 +18,7 @@
     "href": "lectures.html#week-1",
     "title": "Lectures",
     "section": "Week 1",
-    "text": "Week 1\n\n11 January 2027\n\nSyllabus and course repository: https://github.com/danilofreire/datasci-capstone\nLecture 01: Course introduction and the project brief\n\n\n\n13 January 2027\n\nLecture 02: Managing a data science project with a partner (slides to come)\nTeam charter due Friday 15 January"
+    "text": "Week 1\n\n11 January 2027\n\nSyllabus and course repository: https://github.com/danilofreire/datasci-capstone\nLecture 01: Course introduction and the project brief\n\n\n\n13 January 2027\n\nLecture 02: Managing a data science project with a partner\nTeam charter due Friday 15 January"
   },
   {
     "objectID": "lectures.html#week-2",
@@ -460,5 +460,117 @@
     "title": "DATASCI 498RW - Quantitative Sciences Capstone",
     "section": "Next class: Wednesday 13 January",
     "text": "Next class: Wednesday 13 January\nLecture 02: Managing a data science project with a partner\n\n\n\nToday in brief\n\nThe team owns a project with a real partner\n48% of the grade is communication\nOne randomised experiment, pre-registered first\nOne role each, and partner data stays private\n\n\n\nBefore Wednesday\n\nRead the syllabus and the project page (it may change often)\nEmail me from your Emory address only\nPick the role you would like\nWrite two questions for the partner\nCharter due Friday 15 January"
+  },
+  {
+    "objectID": "lectures/lecture-02/02-managing-projects.html#lecture-overview",
+    "href": "lectures/lecture-02/02-managing-projects.html#lecture-overview",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Lecture overview",
+    "text": "Lecture overview\n\n\n\n\n1. Working with a partner\n2. The first partner meeting\n3. Roles in practice\n4. How a message gets sent\n\n\n\n5. Organising the team’s work\n6. Risks and the road to pre-registration\n7. Charter work session"
+  },
+  {
+    "objectID": "lectures/lecture-02/02-managing-projects.html#what-a-partner-project-is-like",
+    "href": "lectures/lecture-02/02-managing-projects.html#what-a-partner-project-is-like",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "What a partner project is like",
+    "text": "What a partner project is like\n\n\n\n\nThe partner knows the community well\nThey are busy, and the project is one of many tasks\nThey will not use our jargon. Write for them, not for me\nAnswers take days, so ask early and in writing\nPlans change. Record what changed and why\n\n\n\nWhat the partner needs from us\n\nClear questions, all sent together in one email\nShort, regular updates\nNo surprises before a send\nResults they can act on"
+  },
+  {
+    "objectID": "lectures/lecture-02/02-managing-projects.html#from-the-partners-goal-to-a-research-question",
+    "href": "lectures/lecture-02/02-managing-projects.html#from-the-partners-goal-to-a-research-question",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "From the partner’s goal to a research question",
+    "text": "From the partner’s goal to a research question\n\n\n\n\n\n\n\n\nStep\nExample\n\n\n\n\nPartner’s goal\n“We want more people active in the DSci group”\n\n\nMeasurable outcome\nPosts or replies per member in the two weeks after a message\n\n\nSomething we can change\nWho sends the message, or how it is framed\n\n\nResearch question\nDoes a message from a fellow alumnus raise replies more than one from the department?\n\n\n\n\n\n\nEach step needs the partner’s agreement, especially the outcome\nWe only pick outcomes the partner can see and share"
+  },
+  {
+    "objectID": "lectures/lecture-02/02-managing-projects.html#what-we-need-to-learn-at-the-first-meeting",
+    "href": "lectures/lecture-02/02-managing-projects.html#what-we-need-to-learn-at-the-first-meeting",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "What we need to learn at the first meeting",
+    "text": "What we need to learn at the first meeting\n\n\n\nThe group\n\nHow many members, and how many alumni and students\nHow active they are today\nWhat has been tried already\n\nThe data\n\nWhich engagement measures the platform records\nHow we receive the data, and how often\n\n\nThe messages\n\nEmail, group posts or both\nWho approves the text, and how long it takes\nHow the interns send to a list of members\n\nThe calendar\n\nDates to avoid (exams, holidays, other campaigns)\nWhen the partner wants results"
+  },
+  {
+    "objectID": "lectures/lecture-02/02-managing-projects.html#running-a-good-partner-meeting",
+    "href": "lectures/lecture-02/02-managing-projects.html#running-a-good-partner-meeting",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Running a good partner meeting",
+    "text": "Running a good partner meeting\n\n\n\n\nSend an agenda two days before\nOne person chairs, one person takes notes\nAsk the questions that block our work first\nEnd with who does what, and by when\nSend a written summary the same day\n\n\n\nYour turn\n\n10 minutes as a team\nDraft the agenda for our first meeting\nRank your questions by how much they block us\nWe merge them into one list"
+  },
+  {
+    "objectID": "lectures/lecture-02/02-managing-projects.html#who-does-what-in-the-experiment",
+    "href": "lectures/lecture-02/02-managing-projects.html#who-does-what-in-the-experiment",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Who does what in the experiment",
+    "text": "Who does what in the experiment\n\n\n\n\n\n\n\n\n\n\nTask\nTeam\nPartner\nInterns\n\n\n\n\nChoose the question and outcome\nProposes\nAgrees\n\n\n\nWrite the message versions\nDrafts\nApproves\n\n\n\nRandomly assign members\nDoes it\n\n\n\n\nSend the messages\n\n\nSend exactly as assigned\n\n\nExport engagement data\n\nShares\nMay export\n\n\nAnalyse and report\nDoes it\nReceives\n\n\n\n\n\n\n\nInterns run the group. They are not part of the team, even if you know them from class\nThey never choose who gets which message"
+  },
+  {
+    "objectID": "lectures/lecture-02/02-managing-projects.html#our-team-roles-in-a-normal-week",
+    "href": "lectures/lecture-02/02-managing-projects.html#our-team-roles-in-a-normal-week",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Our team roles in a normal week",
+    "text": "Our team roles in a normal week\n\n\n\n\n\n\n\n\nRole\nA typical week\n\n\n\n\nProject lead\nSets the agenda, updates the task board, checks deadlines\n\n\nPartner liaison\nSends questions and updates, logs every partner decision\n\n\nAnalysis lead\nReviews code, owns the randomisation script\n\n\nWhite paper lead\nKeeps the paper outline in step with the decisions\n\n\nPresentations lead\nPrepares slides for check-ins, keeps a figure folder\n\n\n\n\n\n\nEveryone codes and writes. The role adds work\nIf the liaison is away, the project lead covers"
+  },
+  {
+    "objectID": "lectures/lecture-02/02-managing-projects.html#from-design-to-send-the-hand-off",
+    "href": "lectures/lecture-02/02-managing-projects.html#from-design-to-send-the-hand-off",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "From design to send: the hand-off",
+    "text": "From design to send: the hand-off\n\n\nThe team agrees the design and outcome with the partner\nThe partner approves the final text of every version\nThe analysis lead randomises members with a fixed seed\nThe liaison sends the interns one file: member, version, send date\nThe interns send and return a send log\nThe team checks the log against the assignment"
+  },
+  {
+    "objectID": "lectures/lecture-02/02-managing-projects.html#keeping-the-randomisation-clean",
+    "href": "lectures/lecture-02/02-managing-projects.html#keeping-the-randomisation-clean",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Keeping the randomisation clean",
+    "text": "Keeping the randomisation clean\n\n\n\n\nThe script and seed live in our private repository\nAssignment happens once, before any send\nNobody moves a member to another version\nInterns see versions, not our hypotheses\nProblems go in the log. We never fix them quietly\n\n\n\nWhat breaks an experiment\n\nSomeone sends version B “to the active people”\nA member gets two versions\nA send is delayed for one group only\nWe drop people after seeing the results"
+  },
+  {
+    "objectID": "lectures/lecture-02/02-managing-projects.html#one-private-repository-for-the-project",
+    "href": "lectures/lecture-02/02-managing-projects.html#one-private-repository-for-the-project",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "One private repository for the project",
+    "text": "One private repository for the project\n\n\n\nproject/\n├── README.md\n├── docs/\n│   ├── charter.md\n│   ├── decision-log.md\n│   └── partner-notes/\n├── code/\n├── data/        # partner data only\n├── output/\n└── paper/\n\n\nPrivate repository, shared with me\nPartner data only in data/ or Emory storage\nIssues for tasks, each with an owner and a date\nA project board: to do, doing, review, done\nPull requests, reviewed by a teammate"
+  },
+  {
+    "objectID": "lectures/lecture-02/02-managing-projects.html#the-decision-log",
+    "href": "lectures/lecture-02/02-managing-projects.html#the-decision-log",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "The decision log",
+    "text": "The decision log\n\n\n\n\n\n\n\n\n\n\nDate\nDecision\nWho decided\nWhy\n\n\n\n\n20 Jan\nPrimary outcome is replies in 14 days\nTeam and partner\nThe platform records replies\n\n\n27 Jan\nTwo versions, not four\nTeam\nThe group is small\n\n\n3 Feb\nMessages go by email\nPartner\nGroup posts reach too few members\n\n\n\n\n\n\nExample entries only. The partner has not confirmed any of these\nThe liaison updates it after every partner contact\nIt feeds the progress reports and the white paper"
+  },
+  {
+    "objectID": "lectures/lecture-02/02-managing-projects.html#a-weekly-routine",
+    "href": "lectures/lecture-02/02-managing-projects.html#a-weekly-routine",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "A weekly routine",
+    "text": "A weekly routine\n\n\n\n\nMonday: 10-minute stand-up. Done, next, blocked\nWednesday: work session on the hardest task\nFriday: the liaison sends the partner a short update\nNotes and decisions go in the repository, not in chats\n\n\n\nA weekly update\n\nWhat we did\nWhat we need from you\nWhat comes next\nFive lines is enough"
+  },
+  {
+    "objectID": "lectures/lecture-02/02-managing-projects.html#what-could-go-wrong-and-what-we-would-do",
+    "href": "lectures/lecture-02/02-managing-projects.html#what-could-go-wrong-and-what-we-would-do",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "What could go wrong, and what we would do",
+    "text": "What could go wrong, and what we would do\n\n\n\n\n\n\n\n\n\nRisk\nEarly sign\nResponse\n\n\n\n\nGroup too small for the design\nMember count from the partner\nFewer versions, one outcome\n\n\nData arrive late or not at all\nNo export by week 4\nAgree a fallback measure early\n\n\nApproval takes weeks\nNo reply to drafts\nSend drafts early, set a deadline\n\n\nSend slips past spring break\nWeek 7 without a send\nShorter follow-up window\n\n\nA send goes wrong\nSend log differs from assignment\nLog it, report it, do not rerun\n\n\n\n\n\n\nAdd your own risks to the charter"
+  },
+  {
+    "objectID": "lectures/lecture-02/02-managing-projects.html#working-back-from-the-pre-registration",
+    "href": "lectures/lecture-02/02-managing-projects.html#working-back-from-the-pre-registration",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Working back from the pre-registration",
+    "text": "Working back from the pre-registration\n\n\n\n\nWeek\nDates\nWhat we need\n\n\n\n\n1\n11-15 Jan\nCharter, first meeting, list of questions\n\n\n2-3\n18-29 Jan\nGroup size, measures and data access confirmed\n\n\n4\n1-5 Feb\nMessage versions drafted, power analysis\n\n\n5\n8-12 Feb\nDraft plan to the partner and me\n\n\n6\n15-19 Feb\nPre-registration due 19 Feb (to be confirmed)\n\n\n\n\n\n\nEach step waits on the one before, so delays add up"
+  },
+  {
+    "objectID": "lectures/lecture-02/02-managing-projects.html#your-turn-draft-the-charter",
+    "href": "lectures/lecture-02/02-managing-projects.html#your-turn-draft-the-charter",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Your turn: draft the charter",
+    "text": "Your turn: draft the charter\n\n\n\n\n\nAgree who holds each role\nSet a meeting time outside class\nChoose one channel and a reply time\nDecide how you split and review work\nWrite how you will handle conflict\nList three risks and your response\n\n\n\n\nToday\n\n30 minutes as a team\nPut it in docs/charter.md\nI visit each role in turn\nDue Friday 15 January"
+  },
+  {
+    "objectID": "lectures/lecture-02/02-managing-projects.html#next-class-wednesday-20-january",
+    "href": "lectures/lecture-02/02-managing-projects.html#next-class-wednesday-20-january",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Next class: Wednesday 20 January",
+    "text": "Next class: Wednesday 20 January\nLecture 03: Designing experiments on a social platform\n\n\n\nToday in brief\n\nTurn the partner’s goal into one question\nThe liaison is the only route to the partner and interns\nThe team randomises. The interns send as assigned\nLog decisions and risks in the repository\n\n\n\nBefore Wednesday\n\n\nSubmit the charter by Friday 15 January\nSet up the private repository and invite me\nLiaison: send the partner our meeting agenda\nNo class on Monday 18 January (MLK Day)"
   }
 ]
