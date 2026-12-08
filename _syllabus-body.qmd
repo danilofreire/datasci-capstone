@@ -89,7 +89,7 @@ Attendance is mandatory. Each unexcused absence subtracts 1% from your final gra
 
 ## Assignments
 
-You will do individual and group work outside class, and the team will agree most due dates together. Late work slows the whole team. Each day an individual submission is late costs 5% of that assignment's grade (to be confirmed), and late work is also likely to lower your peer evaluations. Beyond the assignments below, the team will divide the project work itself (data collection, coding, analysis, visualisation).
+You will do individual and group work outside class, and the team will agree most due dates together. Late work slows the whole team. Each day an individual submission is late costs 5% of that assignment's grade, and late work is also likely to lower your peer evaluations. Beyond the assignments below, the team will divide the project work itself (data collection, coding, analysis, visualisation).
 
 **White paper.** At the end of the semester the team co-authors an in-depth report on the problem, the analysis and the recommendations. Each student is responsible for one or more sections, and submits (1) an outline of their sections, (2) a draft and (3) the final sections, which the team integrates into the report. Each submission receives feedback from me, your peers or both. The white paper is written for the partner and for a wider interested public. Most of it should use plain, accessible language. The technical discussion of the experiments and results goes in the main text or an appendix. A literature review or a longer background section is optional and up to the team.
 
