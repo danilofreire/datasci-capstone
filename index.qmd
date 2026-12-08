@@ -1,0 +1,32 @@
+---
+title: "DATASCI 498RW - Quantitative Sciences Capstone"
+subtitle: "Emory University, Section 2, Spring 2027"
+title-block-banner: "#1B3A6B"
+title-block-banner-color: "white"
+---
+
+Welcome to the DSci capstone! This semester you will work as one team with a real partner, [Emory Advancement and Alumni Engagement](https://emory.edu/alumni/). The department has moved its community from Slack to a new group on [Emory Connect](https://connect.emory.edu/), a social network that runs on PeopleGrove. Your job is to find out what makes members take part, and to test ways to raise engagement, most likely with randomised experiments (A/B tests) on the messages and emails the group sends. You will report what you find to the partner in a white paper and at DataBlitz, the department's end-of-term conference.
+
+We meet every Monday and Wednesday from 2:30pm to 3:45pm in the Psychology Building, Room 220. Classes run from 11 January to 26 April 2027.
+
+## Contact information
+
+- **Instructor**: [Danilo Freire](https://danilofreire.github.io/)
+- **Email**: [`danilo.freire@emory.edu`](mailto:danilo.freire@emory.edu)
+- **Office hours**: By appointment. Please email me to arrange a time
+
+## Website structure
+
+This website contains the [course syllabus](syllabus.html), the [lectures](lectures.html) and the [assignments](assignments.html). The course repository at <https://github.com/danilofreire/datasci-capstone> has the same structure. Partner data never goes in this repository, so the team will keep project code and data in a separate, private space agreed with the partner.
+
+## Getting help
+
+If you have a question about the course:
+
+1. Check the [syllabus](syllabus.html) and this page
+2. Ask your teammates, since most project decisions belong to the team
+3. Email me or book a meeting
+
+## License
+
+The materials on this site are licensed under the [MIT License](LICENSE.qmd). You are free to use, modify and distribute them with attribution.

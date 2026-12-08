@@ -1,0 +1,18 @@
+---
+title: "Assignments"
+---
+
+The [syllabus](syllabus.html) describes each assignment and its weight. Detailed instructions, rubrics and due dates will be posted here and on Canvas during the term.
+
+| Assignment | Who submits | Weight |
+|:-----------|:------------|-------:|
+| White paper outline, draft and final sections | Individual | 15% |
+| DataBlitz presentation | Team | 10% |
+| Public-facing communications (two pieces) | Individual | 8% |
+| Reflections | Individual | 7% |
+| Partner progress reports and check-in presentation | Team | 5% |
+| Project contributions | Individual | 13% |
+| Data product and documentation | Team | 5% |
+| Peer evaluations | Individual | 12% |
+
+Class participation (15%) and the stakeholder grade (10%) complete the course grade.

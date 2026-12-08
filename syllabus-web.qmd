@@ -1,0 +1,8 @@
+---
+title: "Syllabus"
+output-file: syllabus.html
+---
+
+A [PDF version of the syllabus](syllabus.pdf) is also available.
+
+{{< include _syllabus-body.qmd >}}

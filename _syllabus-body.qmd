@@ -1,0 +1,149 @@
+# Course description
+
+DATASCI 498RW, the Quantitative Sciences Capstone, is the culminating experience for Data and Decision Sciences (DSci) juniors and seniors. Organisations such as non-profits, companies and other university units bring a real problem to the department. You will work in a small team to give them a theoretically sound, analytically rigorous and creative solution. The capstone is where you apply what you know about the foundations, theory and methods of data science, together with your own substantive expertise, to a data-driven problem outside the classroom.
+
+This section has one project and one team of up to 10 students. The course counts towards the Experience and Application requirement with Continuing Communication, so a large share of your grade comes from writing and speaking about the project.
+
+## This semester's project
+
+Our partner is [Emory Advancement and Alumni Engagement](https://emory.edu/alumni/). The department has moved its community of students, alumni, faculty and staff from Slack to a new DSci group on [Emory Connect](https://connect.emory.edu/), a social network that runs on the PeopleGrove platform. The partner's goal is to **raise engagement in that group**: more members who join, post, reply, share resources and connect with each other.
+
+You will find out what drives engagement on the platform and test ways to increase it. A likely approach is a set of randomised experiments (A/B tests) that compare different messages, emails or posts sent to group members. The team will agree the exact questions, data and outcome measures with the partner in the first weeks of term. What the partner can share, and which experiments they will allow, is still to be confirmed.
+
+## How the course works
+
+The capstone runs as a problem-based learning course. You receive the objectives, the grading criteria, a problem statement and the deadlines. The project brief is given in writing and discussed on the first day of class. From there, the team owns the project. This is closer to real-world work: you will work with ambiguous goals, organise yourselves and take responsibility for the outcome.
+
+I act as a facilitator and guide. Your team is responsible for:
+
+- Directing use of class time
+- Deciding when and how to meet outside class
+- Setting team communication norms and expectations
+- Doing the research and reading the problem needs
+- Choosing the technical approach
+- Communicating with the partner through progress reports and a final presentation
+
+You will present the outcome and its materials (code, slides, codebook and white paper) to the partner and stakeholders as a practical data product. Everyone on the team must contribute equally. Expect to spend 9-12 hours a week on the course, including our two class meetings.
+
+# Learning objectives
+
+Through this course, you will:
+
+- Assess your own progress in coding, presentation, organisation and writing
+- Manage a project, its communication channels and any conflicts within an interdisciplinary team
+- Review your peers' work and recommend revisions
+- Incorporate feedback from peers and stakeholders
+- Design, run and analyse randomised experiments on a live platform, and handle personal data responsibly
+- Interpret and summarise project results
+- Create visualisations, presentations and documentation
+- Use communication as a form of inquiry, invention, and reflection
+- Communicate effectively for specialised audiences in more than one genre
+
+# Course logistics
+
+- **Class meetings:** Mondays and Wednesdays, 2:30-3:45pm
+- **Location:** Psychology Building, Room 220
+- **Dates:** 11 January to 26 April 2027
+- **Credit hours:** 4
+- **Enrolment:** Up to 10 students. Department consent required
+- **Instructor:** [Danilo Freire](https://danilofreire.github.io/) ([danilo.freire@emory.edu](mailto:danilo.freire@emory.edu)). Office hours by appointment. Please email me to arrange a time
+- **Course website:** <https://danilofreire.github.io/datasci-capstone/>
+
+Please write to me only from your Emory email address, and I will reply from mine.
+
+# Course requirements
+
+## Attendance
+
+Attendance is mandatory. Each unexcused absence subtracts 1% from your final grade. The quality of your experience in this class depends on being available to communicate with the partner and to work with your team. As in a job, a large part of success here is showing up. Only illness and other extreme circumstances count as excused absences. Please do not come to class if you are sick, and email me before the class you will miss.
+
+## Assignments
+
+You will do individual and group work outside class, and the team will agree most due dates together. Late work slows the whole team. Each day an individual submission is late costs 5% of that assignment's grade (to be confirmed), and late work is also likely to lower your peer evaluations. Beyond the assignments below, the team will divide the project work itself (data collection, coding, analysis, visualisation).
+
+**White paper.** At the end of the semester the team co-authors an in-depth report on the problem, the analysis and the recommendations. Each student is responsible for one or more sections, and submits (1) an outline of their sections, (2) a draft and (3) the final sections, which the team integrates into the report. Each submission receives feedback from me, your peers or both. The white paper is written for the partner and for a wider interested public. Most of it should use plain, accessible language. The technical discussion of the experiments and results goes in the main text or an appendix. A literature review or a longer background section is optional and up to the team.
+
+**Oral presentations.** At the end of the semester the team presents the project at DSci's DataBlitz conference, to the partner, stakeholders, students and faculty. You are responsible for the agenda, the content, the slide design (including visualisations) and answering audience questions. The DataBlitz audience is mixed. You need to present the context and the problem, a plain-language (and visual) account of your approach and results, and enough technical detail for DSci faculty and students. Before DataBlitz, the team will also give at least one check-in presentation, with slides, to the partner.
+
+**Partner progress reports.** The partner expects regular updates. The team sends short written progress reports and runs the check-in meetings, then summarises the partner's feedback and how the team will respond to it.
+
+**Public-facing communications.** You will each produce two pieces for different audiences (the team may add more):
+
+1. A short memo, video or flyer that explains the problem and the main takeaways to a general, non-technical audience
+2. A description of the project for your CV, LinkedIn or another professional site, written for a technical audience
+
+**Reflections.** Throughout the semester you will submit short written reflections on your experience with the project and the team, focused on where you are growing. In a final reflection you will assess your growth in each area of the project: substantive expertise, programming and analysis, visualisation, presenting, writing, working with teammates, and organisation and project management.
+
+## Important dates
+
+Dates follow the [Spring 2027 academic calendar](https://registrar.emory.edu/_includes/documents/sections/academic-calendar/2026-2027-academic-calendar-dates-050525.pdf). Dates marked "to be confirmed" depend on the department or the partner, and I will update them once they are fixed.
+
+| Date | Event |
+|:-----------------------------|:----------------------------------|
+| Monday 11 January | First class. Project brief |
+| Monday 18 January | Martin Luther King Jr. Day, no class |
+| Thursday 21 January | Last day to change your schedule |
+| 8-12 March | Spring break, no class |
+| Thursday 18 March | Last day to change grading basis |
+| Friday 23 April (to be confirmed) | DataBlitz: final presentation to the partner |
+| Monday 26 April | Last class |
+| Friday 30 April (to be confirmed) | Final code, codebook and white paper due |
+
+# Grading and evaluation
+
+At least 40% of your grade comes from communication assignments. In this section the share is 45%.
+
+| Component | Who is graded | Weight |
+|:------------------------------------------------------|:-----------|-----:|
+| **Communication assignments** | | **45%** |
+| White paper (outline 3%, draft 4%, final sections 8%) | Individual | 15% |
+| DataBlitz presentation | Team | 10% |
+| Public-facing communications (two pieces) | Individual | 8% |
+| Reflections (short reflections 4%, final reflection 3%) | Individual | 7% |
+| Partner progress reports and check-in presentation | Team | 5% |
+| **Project work and teamwork** | | **55%** |
+| Active class participation | Individual | 15% |
+| Project contributions (leadership roles, code, code reviews) | Individual | 13% |
+| Quality of the data product and documentation | Team | 5% |
+| Stakeholder grade: response to feedback (5%) and partner evaluation (5%) | Team | 10% |
+| Peer evaluations (3%, 4% and 5%, across the semester) | Individual | 12% |
+| **Total** | | **100%** |
+
+I grade the individual components. The team components are graded on the deliverable as a whole, and the stakeholder grade is set by me together with the partner. Peer evaluations are completed by your teammates three times during the semester.
+
+# Working with partner data
+
+The partner's data is about real people: Emory alumni, students and staff. The following rules apply throughout the course.
+
+- Store partner data only where the partner tells you to. Never commit it to GitHub, this course repository included
+- Share results only in aggregate. No names, emails or profile details in slides, papers or code outputs
+- The partner must approve every message, email or post before it reaches members, including every version tested in an experiment
+- If anyone wants to publish the results beyond the partner and DataBlitz, we will first check with Emory's Institutional Review Board (to be confirmed)
+
+# Course policies
+
+## Accessible learning and accommodations
+
+There are many resources on campus that can help your learning in this course and any other at Emory. They include the Emory Writing Center, the Department of Accessibility Services, Emory Libraries and Academic Advising at the Office of Undergraduate Education. If you need official academic accommodations, you have a right to have them met. To request classroom accommodations or academic adjustments, register with the [Department of Accessibility Services](https://accessibility.emory.edu) (DAS). To use accommodations in this class, send me your official DAS letter as soon as possible and meet me at the start of the semester to discuss your needs. Accommodations take time to set up, so please give at least two weeks' notice before you need them.
+
+## Writing Center
+
+The Emory Writing Center (EWC) is open year-round to support writers in Emory College. They offer one-on-one remote and in-person tutoring for writers working on a range of composition projects (essays, applications, reports, theses, etc.), at any stage of the writing process (from brainstorming to final revisions). Writing Center tutors work on idea development, structure, use of sources, style, grammar, and more. They are not a proofreading or editing service, but rather offer strategies and resources writers can use as they compose, revise, and edit their own work. Tutors also support the literacy needs of English Language Learners (ELL); several tutors are trained ELL Specialists. The Writing Center is located in Callaway N111 and a maximum of two appointments are allowed each week. You can learn more about the Emory Writing Center and make an appointment on their website: http://www.writingcenter.emory.edu. Please review their policies before your first appointment, including their new policy on inclusivity and respect.
+
+## Incomplete grades
+
+Emory's Office of Undergraduate Education (OUE) handles incompletes, with the instructor's permission. The College's general policy is on the [incompletes page](https://catalog.college.emory.edu/policies/incompletes.html), and your OUE academic advisor can answer further questions. You and I must agree on an incomplete before the course ends, and OUE must also approve it.
+
+## AI policy
+
+You may use AI tools in this course only in the ways listed here, or in other ways that both the partner and I approve in advance.
+
+- You may use AI for help with code (writing, debugging and explaining it) and for grammar and style suggestions on text you wrote yourself
+- You may not put partner-provided data into any AI tool without the partner's explicit, written permission. This includes pasting rows, uploading files and describing individual members
+- You need my approval before you submit text, slides or visualisations drafted with AI
+
+Disclose all AI use in every deliverable, including code and documentation, written work and slide decks. A short note is enough: the tool, what you used it for and which parts it affected. You must be able to explain any part of your work when asked. Using AI tools in a manner prohibited in this course syllabus constitutes Cheating under the Emory Honor Code and is thus a form of academic misconduct.
+
+## Honor Code
+
+All students at Emory are expected to follow the [Emory College Honor Code](http://catalog.college.emory.edu/academic/policies-regulations/honor-code.html). Academic misconduct of any kind is not allowed. It includes (1) receiving or giving information about the content or conduct of an examination when you know that releasing it is not allowed, and (2) plagiarism, intentional or not, on any assignment. The Honor Code lists all the activities considered academically dishonest.

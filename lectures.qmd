@@ -1,0 +1,24 @@
+---
+title: "Lectures"
+---
+
+Most class meetings are team work sessions that you run yourselves. The first few classes are short lectures to get the project started. Their slides will appear here before each class.
+
+The schedule may change during the term. Please contact me if anything is unclear.
+
+## Week 1
+
+### 11 January 2027
+
+- Syllabus and course repository: <https://github.com/danilofreire/datasci-capstone>
+- Lecture 01: Course introduction and the project brief (slides to come)
+
+### 13 January 2027
+
+- Lecture 02: Managing a data science project with a partner (slides to come)
+
+## Week 2
+
+### 20 January 2027
+
+- Lecture 03: Designing experiments on a social platform (slides to come)

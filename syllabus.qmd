@@ -1,0 +1,26 @@
+---
+title: "__DATASCI 498RW - Quantitative Sciences Capstone__"
+lang: en-GB
+author: Danilo Freire
+fontfamily: libertine
+monofont: inconsolata
+monofontoptions: scaled=.95
+fontsize: 12pt
+spacing: double
+geometry:
+  - top=2cm
+  - bottom=2cm
+  - left=2cm
+  - right=2cm
+urlcolor: darkblue
+linkcolor: Mahogany
+citecolor: Mahogany
+pdf-engine: pdflatex
+format:
+  pdf:
+    template: syllabus-template.latex
+    toc: false
+    number-sections: false
+---
+
+{{< include _syllabus-body.qmd >}}

@@ -1,0 +1,149 @@
+[
+  {
+    "objectID": "LICENSE.html",
+    "href": "LICENSE.html",
+    "title": "MIT License",
+    "section": "",
+    "text": "Copyright (c) 2027 Danilo Freire\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "lectures.html",
+    "href": "lectures.html",
+    "title": "Lectures",
+    "section": "",
+    "text": "Most class meetings are team work sessions that you run yourselves. The first few classes are short lectures to get the project started. Their slides will appear here before each class.\nThe schedule may change during the term. Please contact me if anything is unclear."
+  },
+  {
+    "objectID": "lectures.html#week-1",
+    "href": "lectures.html#week-1",
+    "title": "Lectures",
+    "section": "Week 1",
+    "text": "Week 1\n\n11 January 2027\n\nSyllabus and course repository: https://github.com/danilofreire/datasci-capstone\nLecture 01: Course introduction and the project brief (slides to come)\n\n\n\n13 January 2027\n\nLecture 02: Managing a data science project with a partner (slides to come)"
+  },
+  {
+    "objectID": "lectures.html#week-2",
+    "href": "lectures.html#week-2",
+    "title": "Lectures",
+    "section": "Week 2",
+    "text": "Week 2\n\n20 January 2027\n\nLecture 03: Designing experiments on a social platform (slides to come)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "",
+    "text": "Welcome to the DSci capstone! This semester you will work as one team with a real partner, Emory Advancement and Alumni Engagement. The department has moved its community from Slack to a new group on Emory Connect, a social network that runs on PeopleGrove. Your job is to find out what makes members take part, and to test ways to raise engagement, most likely with randomised experiments (A/B tests) on the messages and emails the group sends. You will report what you find to the partner in a white paper and at DataBlitz, the department’s end-of-term conference.\nWe meet every Monday and Wednesday from 2:30pm to 3:45pm in the Psychology Building, Room 220. Classes run from 11 January to 26 April 2027."
+  },
+  {
+    "objectID": "index.html#contact-information",
+    "href": "index.html#contact-information",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Contact information",
+    "text": "Contact information\n\nInstructor: Danilo Freire\nEmail: danilo.freire@emory.edu\nOffice hours: By appointment. Please email me to arrange a time"
+  },
+  {
+    "objectID": "index.html#website-structure",
+    "href": "index.html#website-structure",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Website structure",
+    "text": "Website structure\nThis website contains the course syllabus, the lectures and the assignments. The course repository at https://github.com/danilofreire/datasci-capstone has the same structure. Partner data never goes in this repository, so the team will keep project code and data in a separate, private space agreed with the partner."
+  },
+  {
+    "objectID": "index.html#getting-help",
+    "href": "index.html#getting-help",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Getting help",
+    "text": "Getting help\nIf you have a question about the course:\n\nCheck the syllabus and this page\nAsk your teammates, since most project decisions belong to the team\nEmail me or book a meeting"
+  },
+  {
+    "objectID": "index.html#license",
+    "href": "index.html#license",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "License",
+    "text": "License\nThe materials on this site are licensed under the MIT License. You are free to use, modify and distribute them with attribution."
+  },
+  {
+    "objectID": "syllabus.html",
+    "href": "syllabus.html",
+    "title": "Syllabus",
+    "section": "",
+    "text": "A PDF version of the syllabus is also available."
+  },
+  {
+    "objectID": "syllabus.html#this-semesters-project",
+    "href": "syllabus.html#this-semesters-project",
+    "title": "Syllabus",
+    "section": "This semester’s project",
+    "text": "This semester’s project\nOur partner is Emory Advancement and Alumni Engagement. The department has moved its community of students, alumni, faculty and staff from Slack to a new DSci group on Emory Connect, a social network that runs on the PeopleGrove platform. The partner’s goal is to raise engagement in that group: more members who join, post, reply, share resources and connect with each other.\nYou will find out what drives engagement on the platform and test ways to increase it. A likely approach is a set of randomised experiments (A/B tests) that compare different messages, emails or posts sent to group members. The team will agree the exact questions, data and outcome measures with the partner in the first weeks of term. What the partner can share, and which experiments they will allow, is still to be confirmed."
+  },
+  {
+    "objectID": "syllabus.html#how-the-course-works",
+    "href": "syllabus.html#how-the-course-works",
+    "title": "Syllabus",
+    "section": "How the course works",
+    "text": "How the course works\nThe capstone runs as a problem-based learning course. You receive the objectives, the grading criteria, a problem statement and the deadlines. The project brief is given in writing and discussed on the first day of class. From there, the team owns the project. This is closer to real-world work: you will work with ambiguous goals, organise yourselves and take responsibility for the outcome.\nI act as a facilitator and guide. Your team is responsible for:\n\nDirecting use of class time\nDeciding when and how to meet outside class\nSetting team communication norms and expectations\nDoing the research and reading the problem needs\nChoosing the technical approach\nCommunicating with the partner through progress reports and a final presentation\n\nYou will present the outcome and its materials (code, slides, codebook and white paper) to the partner and stakeholders as a practical data product. Everyone on the team must contribute equally. Expect to spend 9-12 hours a week on the course, including our two class meetings."
+  },
+  {
+    "objectID": "syllabus.html#attendance",
+    "href": "syllabus.html#attendance",
+    "title": "Syllabus",
+    "section": "Attendance",
+    "text": "Attendance\nAttendance is mandatory. Each unexcused absence subtracts 1% from your final grade. The quality of your experience in this class depends on being available to communicate with the partner and to work with your team. As in a job, a large part of success here is showing up. Only illness and other extreme circumstances count as excused absences. Please do not come to class if you are sick, and email me before the class you will miss."
+  },
+  {
+    "objectID": "syllabus.html#assignments",
+    "href": "syllabus.html#assignments",
+    "title": "Syllabus",
+    "section": "Assignments",
+    "text": "Assignments\nYou will do individual and group work outside class, and the team will agree most due dates together. Late work slows the whole team. Each day an individual submission is late costs 5% of that assignment’s grade (to be confirmed), and late work is also likely to lower your peer evaluations. Beyond the assignments below, the team will divide the project work itself (data collection, coding, analysis, visualisation).\nWhite paper. At the end of the semester the team co-authors an in-depth report on the problem, the analysis and the recommendations. Each student is responsible for one or more sections, and submits (1) an outline of their sections, (2) a draft and (3) the final sections, which the team integrates into the report. Each submission receives feedback from me, your peers or both. The white paper is written for the partner and for a wider interested public. Most of it should use plain, accessible language. The technical discussion of the experiments and results goes in the main text or an appendix. A literature review or a longer background section is optional and up to the team.\nOral presentations. At the end of the semester the team presents the project at DSci’s DataBlitz conference, to the partner, stakeholders, students and faculty. You are responsible for the agenda, the content, the slide design (including visualisations) and answering audience questions. The DataBlitz audience is mixed. You need to present the context and the problem, a plain-language (and visual) account of your approach and results, and enough technical detail for DSci faculty and students. Before DataBlitz, the team will also give at least one check-in presentation, with slides, to the partner.\nPartner progress reports. The partner expects regular updates. The team sends short written progress reports and runs the check-in meetings, then summarises the partner’s feedback and how the team will respond to it.\nPublic-facing communications. You will each produce two pieces for different audiences (the team may add more):\n\nA short memo, video or flyer that explains the problem and the main takeaways to a general, non-technical audience\nA description of the project for your CV, LinkedIn or another professional site, written for a technical audience\n\nReflections. Throughout the semester you will submit short written reflections on your experience with the project and the team, focused on where you are growing. In a final reflection you will assess your growth in each area of the project: substantive expertise, programming and analysis, visualisation, presenting, writing, working with teammates, and organisation and project management."
+  },
+  {
+    "objectID": "syllabus.html#important-dates",
+    "href": "syllabus.html#important-dates",
+    "title": "Syllabus",
+    "section": "Important dates",
+    "text": "Important dates\nDates follow the Spring 2027 academic calendar. Dates marked “to be confirmed” depend on the department or the partner, and I will update them once they are fixed.\n\n\n\n\n\n\n\nDate\nEvent\n\n\n\n\nMonday 11 January\nFirst class. Project brief\n\n\nMonday 18 January\nMartin Luther King Jr. Day, no class\n\n\nThursday 21 January\nLast day to change your schedule\n\n\n8-12 March\nSpring break, no class\n\n\nThursday 18 March\nLast day to change grading basis\n\n\nFriday 23 April (to be confirmed)\nDataBlitz: final presentation to the partner\n\n\nMonday 26 April\nLast class\n\n\nFriday 30 April (to be confirmed)\nFinal code, codebook and white paper due"
+  },
+  {
+    "objectID": "syllabus.html#accessible-learning-and-accommodations",
+    "href": "syllabus.html#accessible-learning-and-accommodations",
+    "title": "Syllabus",
+    "section": "Accessible learning and accommodations",
+    "text": "Accessible learning and accommodations\nThere are many resources on campus that can help your learning in this course and any other at Emory. They include the Emory Writing Center, the Department of Accessibility Services, Emory Libraries and Academic Advising at the Office of Undergraduate Education. If you need official academic accommodations, you have a right to have them met. To request classroom accommodations or academic adjustments, register with the Department of Accessibility Services (DAS). To use accommodations in this class, send me your official DAS letter as soon as possible and meet me at the start of the semester to discuss your needs. Accommodations take time to set up, so please give at least two weeks’ notice before you need them."
+  },
+  {
+    "objectID": "syllabus.html#writing-center",
+    "href": "syllabus.html#writing-center",
+    "title": "Syllabus",
+    "section": "Writing Center",
+    "text": "Writing Center\nThe Emory Writing Center (EWC) is open year-round to support writers in Emory College. They offer one-on-one remote and in-person tutoring for writers working on a range of composition projects (essays, applications, reports, theses, etc.), at any stage of the writing process (from brainstorming to final revisions). Writing Center tutors work on idea development, structure, use of sources, style, grammar, and more. They are not a proofreading or editing service, but rather offer strategies and resources writers can use as they compose, revise, and edit their own work. Tutors also support the literacy needs of English Language Learners (ELL); several tutors are trained ELL Specialists. The Writing Center is located in Callaway N111 and a maximum of two appointments are allowed each week. You can learn more about the Emory Writing Center and make an appointment on their website: http://www.writingcenter.emory.edu. Please review their policies before your first appointment, including their new policy on inclusivity and respect."
+  },
+  {
+    "objectID": "syllabus.html#incomplete-grades",
+    "href": "syllabus.html#incomplete-grades",
+    "title": "Syllabus",
+    "section": "Incomplete grades",
+    "text": "Incomplete grades\nEmory’s Office of Undergraduate Education (OUE) handles incompletes, with the instructor’s permission. The College’s general policy is on the incompletes page, and your OUE academic advisor can answer further questions. You and I must agree on an incomplete before the course ends, and OUE must also approve it."
+  },
+  {
+    "objectID": "syllabus.html#ai-policy",
+    "href": "syllabus.html#ai-policy",
+    "title": "Syllabus",
+    "section": "AI policy",
+    "text": "AI policy\nYou may use AI tools in this course only in the ways listed here, or in other ways that both the partner and I approve in advance.\n\nYou may use AI for help with code (writing, debugging and explaining it) and for grammar and style suggestions on text you wrote yourself\nYou may not put partner-provided data into any AI tool without the partner’s explicit, written permission. This includes pasting rows, uploading files and describing individual members\nYou need my approval before you submit text, slides or visualisations drafted with AI\n\nDisclose all AI use in every deliverable, including code and documentation, written work and slide decks. A short note is enough: the tool, what you used it for and which parts it affected. You must be able to explain any part of your work when asked. Using AI tools in a manner prohibited in this course syllabus constitutes Cheating under the Emory Honor Code and is thus a form of academic misconduct."
+  },
+  {
+    "objectID": "syllabus.html#honor-code",
+    "href": "syllabus.html#honor-code",
+    "title": "Syllabus",
+    "section": "Honor Code",
+    "text": "Honor Code\nAll students at Emory are expected to follow the Emory College Honor Code. Academic misconduct of any kind is not allowed. It includes (1) receiving or giving information about the content or conduct of an examination when you know that releasing it is not allowed, and (2) plagiarism, intentional or not, on any assignment. The Honor Code lists all the activities considered academically dishonest."
+  },
+  {
+    "objectID": "assignments.html",
+    "href": "assignments.html",
+    "title": "Assignments",
+    "section": "",
+    "text": "The syllabus describes each assignment and its weight. Detailed instructions, rubrics and due dates will be posted here and on Canvas during the term.\n\n\n\nAssignment\nWho submits\nWeight\n\n\n\n\nWhite paper outline, draft and final sections\nIndividual\n15%\n\n\nDataBlitz presentation\nTeam\n10%\n\n\nPublic-facing communications (two pieces)\nIndividual\n8%\n\n\nReflections\nIndividual\n7%\n\n\nPartner progress reports and check-in presentation\nTeam\n5%\n\n\nProject contributions\nIndividual\n13%\n\n\nData product and documentation\nTeam\n5%\n\n\nPeer evaluations\nIndividual\n12%\n\n\n\nClass participation (15%) and the stakeholder grade (10%) complete the course grade.\n\n\n\n Back to top"
+  }
+]
