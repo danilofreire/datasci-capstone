@@ -8,6 +8,7 @@ project:
     - lectures.qmd
     - assignments.qmd
     - LICENSE.qmd
+    - "lectures/*/*.qmd"
   post-render:
     - "find . -name '*.quarto_ipynb*' -delete"
 

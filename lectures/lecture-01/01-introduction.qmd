@@ -1,0 +1,423 @@
+---
+title: DATASCI 498RW - Quantitative Sciences Capstone
+subtitle: Lecture 01 - Course introduction and the project brief
+author:
+  - name: Danilo Freire
+    orcid: 0000-0002-4712-6810
+    email: danilo.freire@emory.edu
+    affiliations: "Department of Data and Decision Sciences <br> Emory University"
+format:
+  clean-revealjs:
+    self-contained: false
+    footer: "[Lecture 01](https://danilofreire.github.io/datasci-capstone/lectures/lecture-01/01-introduction.html)"
+transition: slide
+transition-speed: default
+scrollable: true
+revealjs-plugins:
+  - fontawesome
+  - multimodal
+editor:
+  render-on-save: true
+---
+
+# [Welcome to the DSci capstone!]{style="white-space: nowrap; font-size: 0.9em;"} {background-color="#1B3A6B"}
+
+## Lecture overview
+### What we will cover today
+
+:::{style="margin-top: 50px; font-size: 30px; line-height: 2.2;"}
+:::{.columns}
+:::{.column width="50%"}
+- [1. Who we are]{.alert}
+- [2. How the course works]{.alert}
+- [3. Our partner and the research problem]{.alert}
+- [4. Plan]{.alert}
+:::
+
+:::{.column width="50%"}
+- [5. Team roles and the charter]{.alert}
+- [6. Data and ethics]{.alert}
+- [7. What we should do next]{.alert}
+:::
+:::
+:::
+
+# Who we are {background-color="#1B3A6B"}
+
+## Nice to meet you
+### A bit about me, and then about you
+
+:::: {.columns}
+::: {.column width="45%"}
+<img src="figures/profile.jpg" alt="Danilo Freire" width="200" height="200" align="center"/>
+
+::: {style="font-size: 24px;"}
+{{< fa envelope >}} [danilo.freire@emory.edu](mailto:danilo.freire@emory.edu)
+
+{{< fa globe >}} <https://danilofreire.github.io/>
+
+{{< fa brands github >}} <https://github.com/danilofreire/>
+:::
+:::
+
+::: {.column width="55%"}
+::: {style="margin-top: 40px; font-size: 26px;"}
+- Visiting Assistant Professor, [DSci](https://quantitative.emory.edu)
+- I work on experiments and causal inference
+- Here I am your facilitator. The team runs the project
+:::
+
+:::{style="background: rgba(27, 58, 107, 0.08); padding: 18px; border-radius: 10px; font-size: 24px; margin-top: 30px;"}
+[Your turn]{.alert}
+
+- Your name and major
+- One skill you bring
+- What you want from the capstone
+:::
+:::
+::::
+
+# How the course works {background-color="#1B3A6B"}
+
+## A capstone with a real partner
+### How the course works
+
+:::{style="margin-top: 50px; font-size: 28px;"}
+:::{.columns}
+:::{.column width="50%"}
+- A real partner and a real problem
+- [The team owns the project]{.alert}. I am your guide
+- Expect goals and details to change
+- Plan for [9-12 hours a week]{.alert}
+- [48%]{.alert} of the grade comes from communication
+  - The course counts for Continuing Communication
+:::
+
+:::{.column width="50%"}
+:::{style="background: rgba(27, 58, 107, 0.08); padding: 18px; border-radius: 10px; font-size: 22px;"}
+[Where to find things]{.alert}
+
+- [danilofreire.github.io/datasci-capstone](https://danilofreire.github.io/datasci-capstone)
+- [github.com/danilofreire/datasci-capstone](https://github.com/danilofreire/datasci-capstone)
+- Canvas: submissions and grades
+:::
+:::
+:::
+:::
+
+## Deliverables
+### What you will produce this term
+
+:::{style="margin-top: 30px; font-size: 24px;"}
+:::{.columns}
+:::{.column width="50%"}
+- [White paper]{.alert} written by the whole team
+  - Each of you writes an outline, a draft and final sections
+- [DataBlitz presentation]{.alert} to the partner and the department
+  - At least one check-in presentation before it
+- [Partner progress reports]{.alert} and check-in meetings
+- [Pre-registration]{.alert}, a one-page analysis plan
+:::
+
+:::{.column width="50%"}
+- [Public-facing pieces]{.alert}, two per student
+  - A memo, video or flyer for a general audience
+  - A project description for your CV or LinkedIn
+- [Reflections]{.alert} during the term and a final one
+- [Code, codebook and documentation]{.alert} for the partner
+:::
+:::
+:::
+
+## Grading
+
+:::{style="margin-top: 20px; display: flex; justify-content: center; font-size: 22px;"}
+| [Component]{.alert} | [Who is graded]{.alert} | [Weight]{.alert} |
+|:------------------------------------------------------|:-----------|-----:|
+| [Communication assignments]{.alert} | | **48%** |
+| White paper (outline 3%, draft 4%, final sections 8%) | Individual | 15% |
+| DataBlitz presentation | Team | 10% |
+| Public-facing communications (two pieces) | Individual | 8% |
+| Reflections (short reflections 4%, final reflection 3%) | Individual | 7% |
+| Partner progress reports and check-in presentation | Team | 5% |
+| Pre-registration (one-page analysis plan) | Team | 3% |
+| [Project work and teamwork]{.alert} | | **52%** |
+| Active class participation | Individual | 12% |
+| Project contributions (leadership roles, code, code reviews) | Individual | 13% |
+| Quality of the data product and documentation | Team | 5% |
+| Stakeholder grade: response to feedback (5%) and partner evaluation (5%) | Team | 10% |
+| Peer evaluations (3%, 4% and 5%, across the semester) | Individual | 12% |
+:::
+
+## Course policies
+
+:::{style="margin-top: 50px; font-size: 28px;"}
+- [Attendance is mandatory]{.alert}. Each unexcused absence costs 1%
+- If you are sick, stay home and email me before class
+- Late individual work loses [5% a day]{.alert}
+- [AI]{.alert} is fine for code and for grammar on your own text
+  - Never put partner data into AI without the partner's permission
+  - Ask me before submitting AI-drafted text or slides
+  - Disclose all AI use
+- Full policies, accommodations and the Honor Code are in the [syllabus](https://danilofreire.github.io/datasci-capstone/syllabus.html)
+:::
+
+# Our partner and the research problem {background-color="#1B3A6B"}
+
+## Our partner and the problem
+### Emory Advancement and Alumni Engagement
+
+:::{style="margin-top: 50px; font-size: 26px;"}
+:::{.columns}
+:::{.column width="58%"}
+- DSci moved its community from Slack to [Emory Connect](https://connect.emory.edu/), which runs on PeopleGrove
+- Members post, reply, share resources and find mentors
+- The group is new and needs [more activity]{.alert}
+- We want to find out [what gets members to engage]{.alert}
+- Then we test one way to raise engagement
+:::
+
+:::{.column width="42%"}
+:::{style="background: rgba(27, 58, 107, 0.08); padding: 18px; border-radius: 10px; font-size: 24px;"}
+[What counts as engagement?]{.alert}
+
+- Joining and completing a profile
+- Posting, replying and sharing
+- Connecting and mentoring
+- We agree the measures with the partner
+:::
+:::
+:::
+:::
+
+## Who is in the group?
+### Alumni and current students
+
+:::{style="margin-top: 50px; font-size: 26px;"}
+:::{.columns}
+:::{.column width="55%"}
+- [Alumni]{.alert} in data science and related fields
+  - Give advice, hire, stay in touch
+- [Current DSci students]{.alert}
+  - Look for mentors, jobs and internships
+- Faculty and staff are members too
+- A message that works for one group may fail with the other
+:::
+
+:::{.column width="45%"}
+:::{style="background: rgba(200, 50, 50, 0.08); padding: 18px; border-radius: 10px; font-size: 24px;"}
+[To be confirmed with the partner]{.alert}
+
+- Group size and mix
+- How active members are today
+- Which measures we can see
+- How we get and store the data
+- Email, group posts or both
+:::
+:::
+:::
+:::
+
+## Your turn
+### Why would someone join and never post?
+
+:::{style="margin-top: 40px; font-size: 30px;"}
+5 minutes in pairs, then we share
+
+- Which online group did you join and stop using? Why?
+- What would make an alumnus answer a student?
+- What would make a student ask an alumnus for help?
+- Which idea could we test with a message?
+:::
+
+# Plan {background-color="#1B3A6B"}
+
+## Why an experiment?
+### One possible design
+
+:::{style="margin-top: 50px; font-size: 26px;"}
+:::{.columns}
+:::{.column width="52%"}
+- Members who open messages may be more engaged anyway
+- In a [randomised experiment]{.alert}, chance decides who gets which message
+- The groups are then alike, except for the message
+- So any difference shows what [the message caused]{.alert}
+- Companies call this an [A/B test]{.alert}
+:::
+
+:::{.column width="48%"}
+:::{style="display: flex; justify-content: center; font-size: 26px;"}
+| | Department | Peer |
+|:--|:--:|:--:|
+| **Help others** | Version A | Version B |
+| **Get something** | Version C | Version D |
+:::
+
+:::{style="font-size: 18px; margin-top: 10px; text-align: center;"}
+E.g. "help a current student" vs "find a mentor or job"
+:::
+
+:::{style="font-size: 22px; margin-top: 20px;"}
+- Each member gets one version at random
+- We choose the final design with the partner
+:::
+:::
+:::
+:::
+
+## Who does what
+### The team, the partner and the interns
+
+:::{style="margin-top: 50px; font-size: 28px;"}
+- The team [designs the experiment and analyses the data]{.alert}
+- The partner approves every message and decides what data we get
+- The interns [manage the group]{.alert}
+  - They send the messages, and do no analysis for us
+- Our [partner liaison]{.alert} handles all requests to them
+:::
+
+## Statistical power and pre-registration
+
+:::{style="margin-top: 50px; font-size: 25px;"}
+:::{.columns}
+:::{.column width="52%"}
+- [Power]{.alert} is the chance of detecting an effect that is really there
+- It grows with group size, and our group is probably small (size to be confirmed)
+- So we run one experiment with [one primary outcome]{.alert}
+- Fewer message versions if the group is very small
+- We run a power analysis once we know the size
+:::
+
+:::{.column width="48%"}
+:::{style="background: rgba(27, 58, 107, 0.08); padding: 18px; border-radius: 10px; font-size: 22px;"}
+[Pre-registration]{.alert}
+
+- One page, written before any message goes out
+- Question, conditions, assignment, outcome, main comparison
+- How we handle a small sample and missing data
+- It stops us picking the outcome that looks best
+- The partner and I approve it first
+- Due 19 February (to be confirmed), worth 3%
+:::
+:::
+:::
+:::
+
+## Timeline
+### May change once the partner confirms details
+
+:::{style="margin-top: 50px; display: flex; justify-content: center; font-size: 28px;"}
+| [Weeks]{.alert} | [Dates]{.alert} | [What happens]{.alert} |
+|:------|:------|:-------------|
+| 1 | 11-15 Jan | Brief, charter, first partner meeting |
+| 2-4 | 18 Jan-5 Feb | Learn the platform, agree measures and data |
+| 5-6 | 8-19 Feb | Design the experiment, write the plan |
+| 7-11 | 22 Feb-2 Apr | Run the experiment (spring break 8-12 Mar) |
+| 12-15 | 5-26 Apr | Analyse, write, present at DataBlitz (23 Apr, to be confirmed) |
+:::
+
+# Team roles and the charter {background-color="#1B3A6B"}
+
+## Team roles: one role each
+
+:::{style="margin-top: 40px; display: flex; justify-content: center; font-size: 26px;"}
+| [Role]{.alert} | [Responsibilities]{.alert} |
+|:-----|:-----------------|
+| Project lead | Runs meetings, keeps the plan, tracks deadlines |
+| Partner liaison | Single contact with the partner and interns |
+| Analysis lead | Leads the pre-registration, design and code reviews |
+| White paper lead | Plans the paper and merges the sections |
+| Presentations lead | Leads the check-in and DataBlitz presentations |
+:::
+
+:::{style="margin-top: 20px; font-size: 25px;"}
+- Chosen in the charter, with [one swap]{.alert} allowed at mid-term
+- Two people may share a role in a team of six or more, except partner liaison
+- Everyone still codes and writes. Your role counts towards [project contributions]{.alert}
+:::
+
+## Team charter: due Friday 15 January
+
+:::{style="margin-top: 50px; font-size: 26px;"}
+:::{.columns}
+:::{.column width="58%"}
+- Who holds each role
+- When and how you meet outside class
+- Which channels you use, and how fast you reply
+- How you decide and divide the work
+- How you resolve conflicts, and when you bring me in
+:::
+
+:::{.column width="42%"}
+:::{style="background: rgba(27, 58, 107, 0.08); padding: 18px; border-radius: 10px; font-size: 24px;"}
+[Good to know]{.alert}
+
+- It is ungraded
+- Revisit it before each peer evaluation
+- Start today, finish on Wednesday
+:::
+:::
+:::
+:::
+
+# Data and ethics {background-color="#1B3A6B"}
+
+## Data about real people: rules for the term
+
+:::{style="margin-top: 50px; font-size: 25px;"}
+:::{.columns}
+:::{.column width="55%"}
+- Partner data stays in our [private repository]{.alert} or approved Emory storage
+  - Never on the public course site
+- Share results [only in aggregate]{.alert}. No names, emails or profiles
+- What the partner tells us is [confidential]{.alert}
+- The partner approves every message version
+- I will ask the [IRB]{.alert} whether the experiment needs review
+:::
+
+:::{.column width="45%"}
+:::{style="background: rgba(27, 58, 107, 0.08); padding: 18px; border-radius: 10px; font-size: 23px;"}
+[Discussion]{.alert}
+
+- Members won't know which message they got. Is that a problem?
+- What makes a message harmless?
+- Who should see the results, and how?
+- What would you want to know as a member?
+:::
+:::
+:::
+:::
+
+# What we should do next {background-color="#1B3A6B"}
+
+## Next class: Wednesday 13 January
+### Lecture 02: Managing a data science project with a partner
+
+:::{style="margin-top: 50px; font-size: 26px;"}
+:::{.columns}
+:::{.column width="50%"}
+[Today in brief]{.alert}
+
+- The team owns a project with a real partner
+- 48% of the grade is communication
+- One randomised experiment, pre-registered first
+- One role each, and partner data stays private
+:::
+
+:::{.column width="50%"}
+:::{style="background: rgba(27, 58, 107, 0.08); padding: 18px; border-radius: 10px; font-size: 24px;"}
+[Before Wednesday]{.alert}
+
+1. Read the [syllabus](https://danilofreire.github.io/datasci-capstone/syllabus.html) and the [project page](https://danilofreire.github.io/datasci-capstone/project.html) (it may change often)
+2. Email me from your Emory address only
+3. Pick the role you would like
+4. Write two questions for the partner
+5. Charter due [Friday 15 January]{.alert}
+:::
+:::
+:::
+:::
+
+# Questions? {background-color="#1B3A6B"}
+
+# Thank you very much! {background-color="#1B3A6B"}

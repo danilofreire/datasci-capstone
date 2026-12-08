@@ -18,7 +18,7 @@
     "href": "lectures.html#week-1",
     "title": "Lectures",
     "section": "Week 1",
-    "text": "Week 1\n\n11 January 2027\n\nSyllabus and course repository: https://github.com/danilofreire/datasci-capstone\nLecture 01: Course introduction and the project brief (slides to come)\n\n\n\n13 January 2027\n\nLecture 02: Managing a data science project with a partner (slides to come)\nTeam charter due Friday 15 January"
+    "text": "Week 1\n\n11 January 2027\n\nSyllabus and course repository: https://github.com/danilofreire/datasci-capstone\nLecture 01: Course introduction and the project brief\n\n\n\n13 January 2027\n\nLecture 02: Managing a data science project with a partner (slides to come)\nTeam charter due Friday 15 January"
   },
   {
     "objectID": "lectures.html#week-2",
@@ -222,5 +222,243 @@
     "title": "Assignments",
     "section": "",
     "text": "The syllabus describes each assignment and its weight. Detailed instructions, rubrics and due dates will be posted here and on Canvas during the term.\n\n\n\nAssignment\nWho submits\nWeight\n\n\n\n\nWhite paper outline, draft and final sections\nIndividual\n15%\n\n\nDataBlitz presentation\nTeam\n10%\n\n\nPublic-facing communications (two pieces)\nIndividual\n8%\n\n\nReflections\nIndividual\n7%\n\n\nPartner progress reports and check-in presentation\nTeam\n5%\n\n\nPre-registration (one-page analysis plan)\nTeam\n3%\n\n\nProject contributions\nIndividual\n13%\n\n\nData product and documentation\nTeam\n5%\n\n\nPeer evaluations\nIndividual\n12%\n\n\n\nClass participation (12%) and the stakeholder grade (10%) complete the course grade.\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#lecture-overview",
+    "href": "lectures/lecture-01/01-introduction.html#lecture-overview",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Lecture overview",
+    "text": "Lecture overview\nWhat we will cover today\n\n\n\n\n1. Who we are\n2. How the course works\n3. Our partner and the research problem\n4. Plan\n\n\n\n5. Team roles and the charter\n6. Data and ethics\n7. What we should do next"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#course-materials",
+    "href": "lectures/lecture-01/01-introduction.html#course-materials",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Course materials",
+    "text": "Course materials\nWhere to find everything\n\n Course website https://danilofreire.github.io/datasci-capstone\n Course repository https://github.com/danilofreire/datasci-capstone\n\nThe syllabus, the project page and these slides are on the website\nWe use Canvas to submit assignments and post grades\nPlease write to me from your Emory email address only\n\n\n\n\n\n\n\nNote\n\n\nThe project page changes as the partner confirms details, so please check it every week"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#instructor",
+    "href": "lectures/lecture-01/01-introduction.html#instructor",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Instructor",
+    "text": "Instructor\nA bit about me\n\n\n\n\n danilo.freire@emory.edu\n https://danilofreire.github.io/\n https://github.com/danilofreire/\n\n\n\n Visiting Assistant Professor in the Department of Data and Decision Sciences\n I work on causal inference with experiments and quasi-experiments\n In this course I am your facilitator and guide. The team runs the project"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#what-about-you",
+    "href": "lectures/lecture-01/01-introduction.html#what-about-you",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "What about you?",
+    "text": "What about you?\n\nPlease introduce yourself! 👋\n\nYour name and your major\nOne skill you bring to the team (coding, writing, design, statistics, people…)\nOne thing you want to get out of the capstone"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#a-capstone-with-a-real-partner",
+    "href": "lectures/lecture-01/01-introduction.html#a-capstone-with-a-real-partner",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "A capstone with a real partner",
+    "text": "A capstone with a real partner\nHow the course works\n\n\n\n\nA real partner and a real problem\nThe team owns the project. I am your guide\nExpect goals and details to change\nPlan for 9-12 hours a week\n48% of the grade comes from communication\n\nThe course counts for Continuing Communication\n\n\n\n\nWhere to find things\n\ndanilofreire.github.io/datasci-capstone\ngithub.com/danilofreire/datasci-capstone\nCanvas: submissions and grades"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#continuing-communication",
+    "href": "lectures/lecture-01/01-introduction.html#continuing-communication",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Continuing Communication",
+    "text": "Continuing Communication\nWhy writing and speaking matter so much here\n\n\nThe course counts towards the Experience and Application requirement with Continuing Communication\nAt least 40% of the grade must come from communication. In this section it is 48%\nYou will write and speak for different audiences\n\nThe partner, who wants clear recommendations\nDSci faculty and students, who want the technical details\nThe general public, who wants the main takeaway in plain language\n\nWe use communication as a way to think, too. Writing the plan down early shows where the plan is weak"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#deliverables",
+    "href": "lectures/lecture-01/01-introduction.html#deliverables",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Deliverables",
+    "text": "Deliverables\nWhat you will produce this term\n\n\n\n\nWhite paper written by the whole team\n\nEach of you writes an outline, a draft and final sections\n\nDataBlitz presentation to the partner and the department\n\nAt least one check-in presentation before it\n\nPartner progress reports and check-in meetings\nPre-registration, a one-page analysis plan\n\n\n\nPublic-facing pieces, two per student\n\nA memo, video or flyer for a general audience\nA project description for your CV or LinkedIn\n\nReflections during the term and a final one\nCode, codebook and documentation for the partner"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#grading",
+    "href": "lectures/lecture-01/01-introduction.html#grading",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Grading",
+    "text": "Grading\n\n\n\n\n\n\n\n\n\nComponent\nWho is graded\nWeight\n\n\n\n\nCommunication assignments\n\n48%\n\n\nWhite paper (outline 3%, draft 4%, final sections 8%)\nIndividual\n15%\n\n\nDataBlitz presentation\nTeam\n10%\n\n\nPublic-facing communications (two pieces)\nIndividual\n8%\n\n\nReflections (short reflections 4%, final reflection 3%)\nIndividual\n7%\n\n\nPartner progress reports and check-in presentation\nTeam\n5%\n\n\nPre-registration (one-page analysis plan)\nTeam\n3%\n\n\nProject work and teamwork\n\n52%\n\n\nActive class participation\nIndividual\n12%\n\n\nProject contributions (leadership roles, code, code reviews)\nIndividual\n13%\n\n\nQuality of the data product and documentation\nTeam\n5%\n\n\nStakeholder grade: response to feedback (5%) and partner evaluation (5%)\nTeam\n10%\n\n\nPeer evaluations (3%, 4% and 5%, across the semester)\nIndividual\n12%"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#grading-1",
+    "href": "lectures/lecture-01/01-introduction.html#grading-1",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Grading",
+    "text": "Grading\nProject work and teamwork (52%)\n\n\n\n\n\n\n\n\n\nComponent\nWho is graded\nWeight\n\n\n\n\nActive class participation\nIndividual\n12%\n\n\nProject contributions (leadership roles, code, code reviews)\nIndividual\n13%\n\n\nQuality of the data product and documentation\nTeam\n5%\n\n\nStakeholder grade: response to feedback (5%) and partner evaluation (5%)\nTeam\n10%\n\n\nPeer evaluations (3%, 4% and 5%, across the semester)\nIndividual\n12%\n\n\n\n\nThe partner helps me set the stakeholder grade\nYour teammates complete peer evaluations three times during the term"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#course-policies",
+    "href": "lectures/lecture-01/01-introduction.html#course-policies",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Course policies",
+    "text": "Course policies\n\n\nAttendance is mandatory. Each unexcused absence costs 1%\nIf you are sick, stay home and email me before class\nLate individual work loses 5% a day\nAI is fine for code and for grammar on your own text\n\nNever put partner data into AI without the partner’s permission\nAsk me before submitting AI-drafted text or slides\nDisclose all AI use\n\nFull policies, accommodations and the Honor Code are in the syllabus"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#our-partner",
+    "href": "lectures/lecture-01/01-introduction.html#our-partner",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Our partner",
+    "text": "Our partner\nEmory Advancement and Alumni Engagement\n\n\nOur partner is Emory Advancement and Alumni Engagement\nThe department has moved its community from Slack to a DSci group on Emory Connect\nEmory Connect is a social network for the Emory community. It runs on the PeopleGrove platform\nMembers can post, reply, share resources, message each other and find mentors\nThe partner’s interns manage the group day to day"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#the-problem",
+    "href": "lectures/lecture-01/01-introduction.html#the-problem",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "The problem",
+    "text": "The problem\nA new group that needs more activity\n\n\nThe group is new, and the partner wants more members to take part\nWhat counts as engagement? Some candidates:\n\nJoining the group and completing a profile\nPosting, replying and sharing resources\nMaking connections and mentoring\n\nWe will agree the exact outcome measures with the partner in the first weeks\nYour task is to find out what gets members to engage, and to test one way to raise engagement"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#who-is-in-the-group",
+    "href": "lectures/lecture-01/01-introduction.html#who-is-in-the-group",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Who is in the group?",
+    "text": "Who is in the group?\nAlumni and current students\n\n\n\n\nAlumni in data science and related fields\n\nGive advice, hire, stay in touch\n\nCurrent DSci students\n\nLook for mentors, jobs and internships\n\nFaculty and staff are members too\nA message that works for one group may fail with the other\n\n\n\nTo be confirmed with the partner\n\nGroup size and mix\nHow active members are today\nWhich measures we can see\nHow we get and store the data\nEmail, group posts or both"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#your-turn",
+    "href": "lectures/lecture-01/01-introduction.html#your-turn",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Your turn",
+    "text": "Your turn\nWhy would someone join and never post?\n\n5 minutes in pairs, then we share\n\nWhich online group did you join and stop using? Why?\nWhat would make an alumnus answer a student?\nWhat would make a student ask an alumnus for help?\nWhich idea could we test with a message?"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#why-an-experiment",
+    "href": "lectures/lecture-01/01-introduction.html#why-an-experiment",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Why an experiment?",
+    "text": "Why an experiment?\nOne possible design\n\n\n\n\nMembers who open messages may be more engaged anyway\nIn a randomised experiment, chance decides who gets which message\nThe groups are then alike, except for the message\nSo any difference shows what the message caused\nCompanies call this an A/B test\n\n\n\n\n\n\n\nDepartment\nPeer\n\n\n\n\nHelp others\nVersion A\nVersion B\n\n\nGet something\nVersion C\nVersion D\n\n\n\n\n\nE.g. “help a current student” vs “find a mentor or job”\n\n\n\nEach member gets one version at random\nWe choose the final design with the partner"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#one-possible-design",
+    "href": "lectures/lecture-01/01-introduction.html#one-possible-design",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "One possible design",
+    "text": "One possible design\nVarying the framing and the sender of a message\n\n\n\n\nFraming\n\nAsk members to help others (“share your experience with a current student”)\nOffer members something (“find a mentor or a job lead”)\n\nSender\n\nThe department\nA fellow student or alumnus\n\nCrossing the two gives four versions of the message\nThe team decides the final design with the partner\n\n\n\n\n\n\nDepartment\nPeer\n\n\n\n\nHelp others\nVersion A\nVersion B\n\n\nGet something\nVersion C\nVersion D\n\n\n\n\nEach member is randomly assigned to one version"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#who-does-what",
+    "href": "lectures/lecture-01/01-introduction.html#who-does-what",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Who does what",
+    "text": "Who does what\nThe team, the partner and the interns\n\n\nThe team designs the experiment and analyses the data\nThe partner approves every message and decides what data we get\nThe interns manage the group\n\nThey send the messages, and do no analysis for us\n\nOur partner liaison handles all requests to them"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#the-catch-a-small-group",
+    "href": "lectures/lecture-01/01-introduction.html#the-catch-a-small-group",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "The catch: a small group",
+    "text": "The catch: a small group\nStatistical power\n\n\nStatistical power is the chance that an experiment detects an effect that is really there\nPower grows with the number of people in the experiment\nOur group is probably small, so power will be limited (group size to be confirmed)\nThis shapes the design\n\nA single well-designed experiment\nOne primary outcome, chosen in advance\nFewer versions of the message if the group is very small\n\nWe will run a power analysis once we know the group size"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#pre-registration",
+    "href": "lectures/lecture-01/01-introduction.html#pre-registration",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Pre-registration",
+    "text": "Pre-registration\nWrite the analysis plan before you see the data\n\n\n\n\nA one-page plan, written before any message goes out\nIt states\n\nThe research question\nThe experimental conditions\nHow members are assigned to them\nThe primary outcome and the main comparison\nHow you handle a small sample and missing data\n\nThe partner and I approve it before the experiment starts\n\n\n\nWhy bother?\n\nIt stops us from picking the outcome that happens to look good\nIt forces design decisions early, while we can still change them\nDue Friday 19 February (to be confirmed), worth 3%\nReport and explain any departure from it in the white paper"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#timeline",
+    "href": "lectures/lecture-01/01-introduction.html#timeline",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Timeline",
+    "text": "Timeline\nMay change once the partner confirms details\n\n\n\n\n\n\n\n\n\nWeeks\nDates\nWhat happens\n\n\n\n\n1\n11-15 Jan\nBrief, charter, first partner meeting\n\n\n2-4\n18 Jan-5 Feb\nLearn the platform, agree measures and data\n\n\n5-6\n8-19 Feb\nDesign the experiment, write the plan\n\n\n7-11\n22 Feb-2 Apr\nRun the experiment (spring break 8-12 Mar)\n\n\n12-15\n5-26 Apr\nAnalyse, write, present at DataBlitz (23 Apr, to be confirmed)"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#team-roles",
+    "href": "lectures/lecture-01/01-introduction.html#team-roles",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Team roles",
+    "text": "Team roles\nOne role each, for the whole term\n\n\n\n\n\n\n\n\nRole\nResponsibilities\n\n\n\n\nProject lead\nRuns team meetings, keeps the plan and task list up to date, tracks deadlines\n\n\nPartner liaison\nIs the team’s single contact with the partner and its interns, schedules check-ins, records decisions and feedback\n\n\nAnalysis lead\nLeads the pre-registration, the experiment design and the code reviews\n\n\nWhite paper lead\nPlans the white paper, sets section deadlines and merges the sections into one report\n\n\nPresentations lead\nLeads the check-in and DataBlitz presentations, from the agenda to the slide design"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#how-roles-work",
+    "href": "lectures/lecture-01/01-introduction.html#how-roles-work",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "How roles work",
+    "text": "How roles work\nA role adds to your work\n\n\nThe team chooses roles in the week-1 charter\nYou may make one swap at mid-term if a role is not working\nWith more than five students, two people may share a role\n\nExcept partner liaison, which stays with one person\n\nEveryone still writes code and white paper sections\nEveryone writes their own reflections and public-facing pieces\nYour work in your role counts towards your project contributions grade"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#the-team-charter",
+    "href": "lectures/lecture-01/01-introduction.html#the-team-charter",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "The team charter",
+    "text": "The team charter\nDue Friday 15 January\n\n\n\n\nA short document that sets out\n\nWho holds each role\nWhen and how you meet outside class\nWhich channels you use, and how quickly you reply\nHow you make decisions and divide the work\nHow you resolve conflicts, and when you bring me in\n\n\n\n\nGood to know\n\nThe charter is ungraded\nYou revisit it before each peer evaluation\nUpdate it whenever something stops working\nStart it today, and finish it on Wednesday"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#working-with-data-about-real-people",
+    "href": "lectures/lecture-01/01-introduction.html#working-with-data-about-real-people",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Working with data about real people",
+    "text": "Working with data about real people\nRules for the whole term\n\n\nThe data describes real Emory alumni, students and staff\nKeep partner data in the team’s private repository or on Emory storage the partner approves\n\nNever on the public course site or the course repository\n\nShare results only in aggregate. No names, emails or profile details in slides, papers or code outputs\nWhat the partner tells us is confidential unless the partner agrees to share it\nThe partner approves every message, including every version we test\nBefore any message goes out, I will ask Emory’s Institutional Review Board (IRB) whether the experiment needs review"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#discussion",
+    "href": "lectures/lecture-01/01-introduction.html#discussion",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Discussion",
+    "text": "Discussion\nIs it fine to experiment on a community?\n\n\nMembers do not know which version of a message they received. Is that a problem?\nWhat makes a message harmless? What would make it not harmless?\nWho should see the results, and in what form?\nWhat would you want to know if you were a member of the group?"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#what-we-learned-today",
+    "href": "lectures/lecture-01/01-introduction.html#what-we-learned-today",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "What we learned today",
+    "text": "What we learned today\n\n\n\n\nThe capstone is a team project with a real partner, and the team owns it\n48% of the grade comes from communication\nThe partner is Emory Advancement and Alumni Engagement\nThe goal is more engagement in the DSci group on Emory Connect\n\n\n\nWe will run one randomised experiment, with the interns sending the messages\nThe pre-registration comes before any message goes out\nEach of you holds one role for the term\nPartner data stays private and results are shared in aggregate"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#next-class",
+    "href": "lectures/lecture-01/01-introduction.html#next-class",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Next class",
+    "text": "Next class\nWednesday 13 January\n\n\n\n\nLecture 02 Managing a data science project with a partner\nBring your role preferences and your questions for the partner\n\n\n\nBefore then\n\nRead the syllabus and the project page, which changes every week\nWrite to me from your Emory email only\nThink about which role you would like\nWrite down two questions for the partner\nCharter due Friday 15 January"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#nice-to-meet-you",
+    "href": "lectures/lecture-01/01-introduction.html#nice-to-meet-you",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Nice to meet you",
+    "text": "Nice to meet you\nA bit about me, and then about you\n\n\n\n\n danilo.freire@emory.edu\n https://danilofreire.github.io/\n https://github.com/danilofreire/\n\n\n\n\nVisiting Assistant Professor, DSci\nI work on experiments and causal inference\nHere I am your facilitator. The team runs the project\n\n\n\nYour turn\n\nYour name and major\nOne skill you bring\nWhat you want from the capstone"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#our-partner-and-the-problem",
+    "href": "lectures/lecture-01/01-introduction.html#our-partner-and-the-problem",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Our partner and the problem",
+    "text": "Our partner and the problem\nEmory Advancement and Alumni Engagement\n\n\n\n\nDSci moved its community from Slack to Emory Connect, which runs on PeopleGrove\nMembers post, reply, share resources and find mentors\nThe group is new and needs more activity\nWe want to find out what gets members to engage\nThen we test one way to raise engagement\n\n\n\nWhat counts as engagement?\n\nJoining and completing a profile\nPosting, replying and sharing\nConnecting and mentoring\nWe agree the measures with the partner"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#statistical-power-and-pre-registration",
+    "href": "lectures/lecture-01/01-introduction.html#statistical-power-and-pre-registration",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Statistical power and pre-registration",
+    "text": "Statistical power and pre-registration\n\n\n\n\nPower is the chance of detecting an effect that is really there\nIt grows with group size, and our group is probably small (size to be confirmed)\nSo we run one experiment with one primary outcome\nFewer message versions if the group is very small\nWe run a power analysis once we know the size\n\n\n\nPre-registration\n\nOne page, written before any message goes out\nQuestion, conditions, assignment, outcome, main comparison\nHow we handle a small sample and missing data\nIt stops us picking the outcome that looks best\nThe partner and I approve it first\nDue 19 February (to be confirmed), worth 3%"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#team-roles-one-role-each",
+    "href": "lectures/lecture-01/01-introduction.html#team-roles-one-role-each",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Team roles: one role each",
+    "text": "Team roles: one role each\n\n\n\n\nRole\nResponsibilities\n\n\n\n\nProject lead\nRuns meetings, keeps the plan, tracks deadlines\n\n\nPartner liaison\nSingle contact with the partner and interns\n\n\nAnalysis lead\nLeads the pre-registration, design and code reviews\n\n\nWhite paper lead\nPlans the paper and merges the sections\n\n\nPresentations lead\nLeads the check-in and DataBlitz presentations\n\n\n\n\n\n\nChosen in the charter, with one swap allowed at mid-term\nTwo people may share a role in a team of six or more, except partner liaison\nEveryone still codes and writes. Your role counts towards project contributions"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#team-charter-due-friday-15-january",
+    "href": "lectures/lecture-01/01-introduction.html#team-charter-due-friday-15-january",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Team charter: due Friday 15 January",
+    "text": "Team charter: due Friday 15 January\n\n\n\n\nWho holds each role\nWhen and how you meet outside class\nWhich channels you use, and how fast you reply\nHow you decide and divide the work\nHow you resolve conflicts, and when you bring me in\n\n\n\nGood to know\n\nIt is ungraded\nRevisit it before each peer evaluation\nStart today, finish on Wednesday"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#data-about-real-people-rules-for-the-term",
+    "href": "lectures/lecture-01/01-introduction.html#data-about-real-people-rules-for-the-term",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Data about real people: rules for the term",
+    "text": "Data about real people: rules for the term\n\n\n\n\nPartner data stays in our private repository or approved Emory storage\n\nNever on the public course site\n\nShare results only in aggregate. No names, emails or profiles\nWhat the partner tells us is confidential\nThe partner approves every message version\nI will ask the IRB whether the experiment needs review\n\n\n\nDiscussion\n\nMembers won’t know which message they got. Is that a problem?\nWhat makes a message harmless?\nWho should see the results, and how?\nWhat would you want to know as a member?"
+  },
+  {
+    "objectID": "lectures/lecture-01/01-introduction.html#next-class-wednesday-13-january",
+    "href": "lectures/lecture-01/01-introduction.html#next-class-wednesday-13-january",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Next class: Wednesday 13 January",
+    "text": "Next class: Wednesday 13 January\nLecture 02: Managing a data science project with a partner\n\n\n\nToday in brief\n\nThe team owns a project with a real partner\n48% of the grade is communication\nOne randomised experiment, pre-registered first\nOne role each, and partner data stays private\n\n\n\nBefore Wednesday\n\nRead the syllabus and the project page (it may change often)\nEmail me from your Emory address only\nPick the role you would like\nWrite two questions for the partner\nCharter due Friday 15 January"
   }
 ]

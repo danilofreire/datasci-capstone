@@ -11,7 +11,7 @@ The schedule may change during the term. Please contact me if anything is unclea
 ### 11 January 2027
 
 - Syllabus and course repository: <https://github.com/danilofreire/datasci-capstone>
-- Lecture 01: Course introduction and the project brief (slides to come)
+- Lecture 01: [Course introduction and the project brief](https://danilofreire.github.io/datasci-capstone/lectures/lecture-01/01-introduction.html)
 
 ### 13 January 2027
 
