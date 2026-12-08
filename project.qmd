@@ -1,0 +1,61 @@
+---
+title: "The project"
+---
+
+## The partner and the problem
+
+Our partner is [Emory Advancement and Alumni Engagement](https://emory.edu/alumni/). The Department of Data and Decision Sciences has moved its community from Slack to a DSci group on [Emory Connect](https://connect.emory.edu/), a social network for the Emory community that runs on the PeopleGrove platform.
+
+The group is new, and the partner wants more members to take part: to post, reply, share resources and connect with each other. Your task is to find out what gets members to engage, and to test one way of raising engagement with a randomised experiment.
+
+## Who is in the group
+
+The group has two main populations, and the team will study both:
+
+- Emory alumni who studied data science, statistics or a related field
+- Current DSci students
+
+Faculty and staff are members too. Alumni and students join for different reasons. Alumni may want to give advice, hire or stay in touch, while students may look for mentors, jobs and internships. A message that works for one group may fail with the other.
+
+## The experiment
+
+The team will design and run one randomised experiment on the platform. Members are randomly assigned to receive different versions of a message, and the team compares how much each group engages afterwards.
+
+One possible design crosses two factors:
+
+- Message framing. For example, a message that asks members to help others ("share your experience with a current student") against one that offers them something ("find a mentor or a job lead")
+- Sender. For example, the same message sent by the department against one sent by a fellow student or alumnus
+
+The team decides the final design with the partner in the first weeks of term. Whatever you choose, you will write a one-page analysis plan before any message goes out (see the [syllabus](syllabus.html)). The group is small, so expect limited statistical power. One well-designed experiment with a single primary outcome is better than several small ones.
+
+## Who does what
+
+- The team designs the experiment, analyses the data and reports the results
+- The partner's interns manage the group and send the approved messages. They are not members of the team, and the team does not ask them to do analysis
+- The partner approves every message before it goes out and decides which data it can share
+- The partner liaison on the team (see [team roles](syllabus.html#team-roles)) handles all requests to the partner and the interns
+
+## Timeline
+
+The dates below are a guide and may change once the partner confirms the details.
+
+| Weeks | Dates | What happens |
+|:------|:------|:-------------|
+| 1 | 11-15 January | Project brief, team charter, first meeting with the partner |
+| 2-4 | 18 January to 5 February | Learn the platform, agree the outcome measures and data access |
+| 5-6 | 8-19 February | Design the experiment and write the analysis plan |
+| 7-11 | 22 February to 2 April | Run the experiment (spring break 8-12 March) |
+| 12-15 | 5-26 April | Analyse the results, write the white paper, present at DataBlitz |
+
+## Still to be confirmed
+
+- Which engagement measures the partner can see and share (for example, logins, posts, replies or new connections)
+- How many members the group has, and how many of them are alumni and students
+- How the team will receive the data, and where it will be stored
+- Whether the messages go out by email, as posts in the group, or both
+
+I will update this page as the partner confirms each point.
+
+## Data and privacy
+
+Partner data stays in a private repository or on Emory storage, never on this public site. The [data and ethics](syllabus.html#data-and-ethics) section of the syllabus has the full rules.

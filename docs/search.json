@@ -18,7 +18,7 @@
     "href": "lectures.html#week-1",
     "title": "Lectures",
     "section": "Week 1",
-    "text": "Week 1\n\n11 January 2027\n\nSyllabus and course repository: https://github.com/danilofreire/datasci-capstone\nLecture 01: Course introduction and the project brief (slides to come)\n\n\n\n13 January 2027\n\nLecture 02: Managing a data science project with a partner (slides to come)"
+    "text": "Week 1\n\n11 January 2027\n\nSyllabus and course repository: https://github.com/danilofreire/datasci-capstone\nLecture 01: Course introduction and the project brief (slides to come)\n\n\n\n13 January 2027\n\nLecture 02: Managing a data science project with a partner (slides to come)\nTeam charter due Friday 15 January"
   },
   {
     "objectID": "lectures.html#week-2",
@@ -26,41 +26,6 @@
     "title": "Lectures",
     "section": "Week 2",
     "text": "Week 2\n\n20 January 2027\n\nLecture 03: Designing experiments on a social platform (slides to come)"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
-    "section": "",
-    "text": "Welcome to the DSci capstone! This semester you will work as one team with a real partner, Emory Advancement and Alumni Engagement. The department has moved its community from Slack to a new group on Emory Connect, a social network that runs on PeopleGrove. Your job is to find out what makes members take part, and to test ways to raise engagement, most likely with randomised experiments (A/B tests) on the messages and emails the group sends. You will report what you find to the partner in a white paper and at DataBlitz, the department’s end-of-term conference.\nWe meet every Monday and Wednesday from 2:30pm to 3:45pm in the Psychology Building, Room 220. Classes run from 11 January to 26 April 2027."
-  },
-  {
-    "objectID": "index.html#contact-information",
-    "href": "index.html#contact-information",
-    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
-    "section": "Contact information",
-    "text": "Contact information\n\nInstructor: Danilo Freire\nEmail: danilo.freire@emory.edu\nOffice hours: By appointment. Please email me to arrange a time"
-  },
-  {
-    "objectID": "index.html#website-structure",
-    "href": "index.html#website-structure",
-    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
-    "section": "Website structure",
-    "text": "Website structure\nThis website contains the course syllabus, the lectures and the assignments. The course repository at https://github.com/danilofreire/datasci-capstone has the same structure. Partner data never goes in this repository, so the team will keep project code and data in a separate, private space agreed with the partner."
-  },
-  {
-    "objectID": "index.html#getting-help",
-    "href": "index.html#getting-help",
-    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
-    "section": "Getting help",
-    "text": "Getting help\nIf you have a question about the course:\n\nCheck the syllabus and this page\nAsk your teammates, since most project decisions belong to the team\nEmail me or book a meeting"
-  },
-  {
-    "objectID": "index.html#license",
-    "href": "index.html#license",
-    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
-    "section": "License",
-    "text": "License\nThe materials on this site are licensed under the MIT License. You are free to use, modify and distribute them with attribution."
   },
   {
     "objectID": "syllabus.html",
@@ -74,14 +39,35 @@
     "href": "syllabus.html#this-semesters-project",
     "title": "Syllabus",
     "section": "This semester’s project",
-    "text": "This semester’s project\nOur partner is Emory Advancement and Alumni Engagement. The department has moved its community of students, alumni, faculty and staff from Slack to a new DSci group on Emory Connect, a social network that runs on the PeopleGrove platform. The partner’s goal is to raise engagement in that group: more members who join, post, reply, share resources and connect with each other.\nYou will find out what drives engagement on the platform and test ways to increase it. A likely approach is a set of randomised experiments (A/B tests) that compare different messages, emails or posts sent to group members. The team will agree the exact questions, data and outcome measures with the partner in the first weeks of term. What the partner can share, and which experiments they will allow, is still to be confirmed."
+    "text": "This semester’s project\nOur partner is Emory Advancement and Alumni Engagement. The department has moved its community of students, alumni, faculty and staff from Slack to a new DSci group on Emory Connect, a social network that runs on the PeopleGrove platform. The partner’s goal is to raise engagement in that group: more members who join, post, reply, share resources and connect with each other.\nYou will find out what drives engagement among the group’s alumni and current students, and test one way to increase it. The team will run one randomised experiment (an A/B test), for example one that varies how a message is framed and who sends it. The partner’s interns send the messages, and the team designs the experiment and analyses the results. The team will agree the exact question, data and outcome measures with the partner in the first weeks of term. What the partner can share is still to be confirmed. The project page has more details and a timeline."
   },
   {
     "objectID": "syllabus.html#how-the-course-works",
     "href": "syllabus.html#how-the-course-works",
     "title": "Syllabus",
     "section": "How the course works",
-    "text": "How the course works\nThe capstone runs as a problem-based learning course. You receive the objectives, the grading criteria, a problem statement and the deadlines. The project brief is given in writing and discussed on the first day of class. From there, the team owns the project. This is closer to real-world work: you will work with ambiguous goals, organise yourselves and take responsibility for the outcome.\nI act as a facilitator and guide. Your team is responsible for:\n\nDirecting use of class time\nDeciding when and how to meet outside class\nSetting team communication norms and expectations\nDoing the research and reading the problem needs\nChoosing the technical approach\nCommunicating with the partner through progress reports and a final presentation\n\nYou will present the outcome and its materials (code, slides, codebook and white paper) to the partner and stakeholders as a practical data product. Everyone on the team must contribute equally. Expect to spend 9-12 hours a week on the course, including our two class meetings."
+    "text": "How the course works\nThe capstone runs as a problem-based learning course. You receive the objectives, the grading criteria, a problem statement and the deadlines. The project brief is given in writing and discussed on the first day of class. From there, the team owns the project. This is closer to real-world work: you will work with ambiguous goals, organise yourselves and take responsibility for the outcome.\nI act as a facilitator and guide. Your team is responsible for:\n\nDirecting use of class time\nDeciding when and how to meet outside class\nSetting team communication norms and expectations\nDoing the research and reading the problem needs\nChoosing the technical approach\nCommunicating with the partner through progress reports and a final presentation"
+  },
+  {
+    "objectID": "syllabus.html#team-charter",
+    "href": "syllabus.html#team-charter",
+    "title": "Syllabus",
+    "section": "Team charter",
+    "text": "Team charter\nIn week 1 the team writes a short charter and submits it by Friday 15 January. It sets out:\n\nWho holds each team role\nWhen and how you meet outside class\nWhich channels you use, and how quickly you reply\nHow you make decisions and divide the work\nHow you resolve conflicts, and when you bring me in\n\nThe charter is ungraded. You will revisit it before each peer evaluation and update it if needed."
+  },
+  {
+    "objectID": "syllabus.html#team-roles",
+    "href": "syllabus.html#team-roles",
+    "title": "Syllabus",
+    "section": "Team roles",
+    "text": "Team roles\nEach of you holds one role for the whole term. The team chooses roles in the week-1 charter, and may make one swap at mid-term if a role is not working.\n\n\n\n\n\n\n\nRole\nResponsibilities\n\n\n\n\nProject lead\nRuns team meetings, keeps the plan and task list up to date, tracks deadlines\n\n\nPartner liaison\nIs the team’s single contact with the partner and its interns, schedules check-ins, records decisions and feedback\n\n\nAnalysis lead\nLeads the pre-registration, the experiment design and the code reviews\n\n\nWhite paper lead\nPlans the white paper, sets section deadlines and merges the sections into one report\n\n\nPresentations lead\nLeads the check-in and DataBlitz presentations, from the agenda to the slide design\n\n\n\nIf the team has more than five students, two people may share any role except partner liaison. A role adds to your work and does not replace it. Everyone writes code and white paper sections, and everyone writes their own reflections and public-facing pieces. Your work in your role counts towards your project contributions grade.\nThe partner’s interns manage the DSci group and send approved messages. They are not members of the team, and all requests to them go through the partner liaison."
+  },
+  {
+    "objectID": "syllabus.html#deliverables",
+    "href": "syllabus.html#deliverables",
+    "title": "Syllabus",
+    "section": "Deliverables",
+    "text": "Deliverables\nYou will present the outcome and its materials (code, slides, codebook and white paper) to the partner and stakeholders as a practical data product. Everyone on the team must contribute equally. Expect to spend 9-12 hours a week on the course, including our two class meetings."
   },
   {
     "objectID": "syllabus.html#attendance",
@@ -95,14 +81,14 @@
     "href": "syllabus.html#assignments",
     "title": "Syllabus",
     "section": "Assignments",
-    "text": "Assignments\nYou will do individual and group work outside class, and the team will agree most due dates together. Late work slows the whole team. Each day an individual submission is late costs 5% of that assignment’s grade (to be confirmed), and late work is also likely to lower your peer evaluations. Beyond the assignments below, the team will divide the project work itself (data collection, coding, analysis, visualisation).\nWhite paper. At the end of the semester the team co-authors an in-depth report on the problem, the analysis and the recommendations. Each student is responsible for one or more sections, and submits (1) an outline of their sections, (2) a draft and (3) the final sections, which the team integrates into the report. Each submission receives feedback from me, your peers or both. The white paper is written for the partner and for a wider interested public. Most of it should use plain, accessible language. The technical discussion of the experiments and results goes in the main text or an appendix. A literature review or a longer background section is optional and up to the team.\nOral presentations. At the end of the semester the team presents the project at DSci’s DataBlitz conference, to the partner, stakeholders, students and faculty. You are responsible for the agenda, the content, the slide design (including visualisations) and answering audience questions. The DataBlitz audience is mixed. You need to present the context and the problem, a plain-language (and visual) account of your approach and results, and enough technical detail for DSci faculty and students. Before DataBlitz, the team will also give at least one check-in presentation, with slides, to the partner.\nPartner progress reports. The partner expects regular updates. The team sends short written progress reports and runs the check-in meetings, then summarises the partner’s feedback and how the team will respond to it.\nPublic-facing communications. You will each produce two pieces for different audiences (the team may add more):\n\nA short memo, video or flyer that explains the problem and the main takeaways to a general, non-technical audience\nA description of the project for your CV, LinkedIn or another professional site, written for a technical audience\n\nReflections. Throughout the semester you will submit short written reflections on your experience with the project and the team, focused on where you are growing. In a final reflection you will assess your growth in each area of the project: substantive expertise, programming and analysis, visualisation, presenting, writing, working with teammates, and organisation and project management."
+    "text": "Assignments\nYou will do individual and group work outside class, and the team will agree most due dates together. Late work slows the whole team. Each day an individual submission is late costs 5% of that assignment’s grade (to be confirmed), and late work is also likely to lower your peer evaluations. Beyond the assignments below, the team will divide the project work itself (data collection, coding, analysis, visualisation).\nWhite paper. At the end of the semester the team co-authors an in-depth report on the problem, the analysis and the recommendations. Each student is responsible for one or more sections, and submits (1) an outline of their sections, (2) a draft and (3) the final sections, which the team integrates into the report. Each submission receives feedback from me, your peers or both. The white paper is written for the partner and for a wider interested public. Most of it should use plain, accessible language. The technical discussion of the experiments and results goes in the main text or an appendix. A literature review or a longer background section is optional and up to the team.\nOral presentations. At the end of the semester the team presents the project at DSci’s DataBlitz conference, to the partner, stakeholders, students and faculty. You are responsible for the agenda, the content, the slide design (including visualisations) and answering audience questions. The DataBlitz audience is mixed. You need to present the context and the problem, a plain-language (and visual) account of your approach and results, and enough technical detail for DSci faculty and students. Before DataBlitz, the team will also give at least one check-in presentation, with slides, to the partner.\nPartner progress reports. The partner expects regular updates. The team sends short written progress reports and runs the check-in meetings, then summarises the partner’s feedback and how the team will respond to it.\nPre-registration. Before any message goes out, the team writes a one-page analysis plan. It states the research question, the experimental conditions, how members are assigned to them, the primary outcome, the main comparison and how you will handle a small sample and missing data. You write it before you see any outcome data, and the partner and I approve it before the experiment starts. It counts as a team communication assignment. In the white paper, report and explain any departure from the plan.\nPublic-facing communications. You will each produce two pieces for different audiences (the team may add more):\n\nA short memo, video or flyer that explains the problem and the main takeaways to a general, non-technical audience\nA description of the project for your CV, LinkedIn or another professional site, written for a technical audience\n\nReflections. Throughout the semester you will submit short written reflections on your experience with the project and the team, focused on where you are growing. In a final reflection you will assess your growth in each area of the project: substantive expertise, programming and analysis, visualisation, presenting, writing, working with teammates, and organisation and project management."
   },
   {
     "objectID": "syllabus.html#important-dates",
     "href": "syllabus.html#important-dates",
     "title": "Syllabus",
     "section": "Important dates",
-    "text": "Important dates\nDates follow the Spring 2027 academic calendar. Dates marked “to be confirmed” depend on the department or the partner, and I will update them once they are fixed.\n\n\n\n\n\n\n\nDate\nEvent\n\n\n\n\nMonday 11 January\nFirst class. Project brief\n\n\nMonday 18 January\nMartin Luther King Jr. Day, no class\n\n\nThursday 21 January\nLast day to change your schedule\n\n\n8-12 March\nSpring break, no class\n\n\nThursday 18 March\nLast day to change grading basis\n\n\nFriday 23 April (to be confirmed)\nDataBlitz: final presentation to the partner\n\n\nMonday 26 April\nLast class\n\n\nFriday 30 April (to be confirmed)\nFinal code, codebook and white paper due"
+    "text": "Important dates\nDates follow the Spring 2027 academic calendar. Dates marked “to be confirmed” depend on the department or the partner, and I will update them once they are fixed.\n\n\n\n\n\n\n\nDate\nEvent\n\n\n\n\nMonday 11 January\nFirst class. Project brief\n\n\nFriday 15 January\nTeam charter due\n\n\nMonday 18 January\nMartin Luther King Jr. Day, no class\n\n\nThursday 21 January\nLast day to change your schedule\n\n\nFriday 19 February (to be confirmed)\nPre-registration (one-page analysis plan) due. No message goes out before it is approved\n\n\n8-12 March\nSpring break, no class\n\n\nThursday 18 March\nLast day to change grading basis\n\n\nFriday 23 April (to be confirmed)\nDataBlitz: final presentation to the partner\n\n\nMonday 26 April\nLast class\n\n\nFriday 30 April (to be confirmed)\nFinal code, codebook and white paper due"
   },
   {
     "objectID": "syllabus.html#accessible-learning-and-accommodations",
@@ -140,10 +126,101 @@
     "text": "Honor Code\nAll students at Emory are expected to follow the Emory College Honor Code. Academic misconduct of any kind is not allowed. It includes (1) receiving or giving information about the content or conduct of an examination when you know that releasing it is not allowed, and (2) plagiarism, intentional or not, on any assignment. The Honor Code lists all the activities considered academically dishonest."
   },
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "",
+    "text": "Welcome to the DSci capstone! This semester you will work as one team with a real partner, Emory Advancement and Alumni Engagement. The department has moved its community from Slack to a new group on Emory Connect, a social network that runs on PeopleGrove. Your job is to find out what makes alumni and current students take part, and to test one way to raise engagement with a randomised experiment (an A/B test) on the messages the group sends. You will report what you find to the partner in a white paper and at DataBlitz, the department’s end-of-term conference.\nWe meet every Monday and Wednesday from 2:30pm to 3:45pm in the Psychology Building, Room 220. Classes run from 11 January to 26 April 2027."
+  },
+  {
+    "objectID": "index.html#contact-information",
+    "href": "index.html#contact-information",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Contact information",
+    "text": "Contact information\n\nInstructor: Danilo Freire\nEmail: danilo.freire@emory.edu\nOffice hours: By appointment. Please email me to arrange a time"
+  },
+  {
+    "objectID": "index.html#website-structure",
+    "href": "index.html#website-structure",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Website structure",
+    "text": "Website structure\nThis website contains the course syllabus, the project description, the lectures and the assignments. The course repository at https://github.com/danilofreire/datasci-capstone has the same structure. Partner data never goes in this repository, so the team will keep project code and data in a separate, private space agreed with the partner."
+  },
+  {
+    "objectID": "index.html#getting-help",
+    "href": "index.html#getting-help",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "Getting help",
+    "text": "Getting help\nIf you have a question about the course:\n\nCheck the syllabus and this page\nAsk your teammates, since most project decisions belong to the team\nEmail me or book a meeting"
+  },
+  {
+    "objectID": "index.html#license",
+    "href": "index.html#license",
+    "title": "DATASCI 498RW - Quantitative Sciences Capstone",
+    "section": "License",
+    "text": "License\nThe materials on this site are licensed under the MIT License. You are free to use, modify and distribute them with attribution."
+  },
+  {
+    "objectID": "project.html",
+    "href": "project.html",
+    "title": "The project",
+    "section": "",
+    "text": "Our partner is Emory Advancement and Alumni Engagement. The Department of Data and Decision Sciences has moved its community from Slack to a DSci group on Emory Connect, a social network for the Emory community that runs on the PeopleGrove platform.\nThe group is new, and the partner wants more members to take part: to post, reply, share resources and connect with each other. Your task is to find out what gets members to engage, and to test one way of raising engagement with a randomised experiment."
+  },
+  {
+    "objectID": "project.html#the-partner-and-the-problem",
+    "href": "project.html#the-partner-and-the-problem",
+    "title": "The project",
+    "section": "",
+    "text": "Our partner is Emory Advancement and Alumni Engagement. The Department of Data and Decision Sciences has moved its community from Slack to a DSci group on Emory Connect, a social network for the Emory community that runs on the PeopleGrove platform.\nThe group is new, and the partner wants more members to take part: to post, reply, share resources and connect with each other. Your task is to find out what gets members to engage, and to test one way of raising engagement with a randomised experiment."
+  },
+  {
+    "objectID": "project.html#who-is-in-the-group",
+    "href": "project.html#who-is-in-the-group",
+    "title": "The project",
+    "section": "Who is in the group",
+    "text": "Who is in the group\nThe group has two main populations, and the team will study both:\n\nEmory alumni who studied data science, statistics or a related field\nCurrent DSci students\n\nFaculty and staff are members too. Alumni and students join for different reasons. Alumni may want to give advice, hire or stay in touch, while students may look for mentors, jobs and internships. A message that works for one group may fail with the other."
+  },
+  {
+    "objectID": "project.html#the-experiment",
+    "href": "project.html#the-experiment",
+    "title": "The project",
+    "section": "The experiment",
+    "text": "The experiment\nThe team will design and run one randomised experiment on the platform. Members are randomly assigned to receive different versions of a message, and the team compares how much each group engages afterwards.\nOne possible design crosses two factors:\n\nMessage framing. For example, a message that asks members to help others (“share your experience with a current student”) against one that offers them something (“find a mentor or a job lead”)\nSender. For example, the same message sent by the department against one sent by a fellow student or alumnus\n\nThe team decides the final design with the partner in the first weeks of term. Whatever you choose, you will write a one-page analysis plan before any message goes out (see the syllabus). The group is small, so expect limited statistical power. One well-designed experiment with a single primary outcome is better than several small ones."
+  },
+  {
+    "objectID": "project.html#who-does-what",
+    "href": "project.html#who-does-what",
+    "title": "The project",
+    "section": "Who does what",
+    "text": "Who does what\n\nThe team designs the experiment, analyses the data and reports the results\nThe partner’s interns manage the group and send the approved messages. They are not members of the team, and the team does not ask them to do analysis\nThe partner approves every message before it goes out and decides which data it can share\nThe partner liaison on the team (see team roles) handles all requests to the partner and the interns"
+  },
+  {
+    "objectID": "project.html#timeline",
+    "href": "project.html#timeline",
+    "title": "The project",
+    "section": "Timeline",
+    "text": "Timeline\nThe dates below are a guide and may change once the partner confirms the details.\n\n\n\n\n\n\n\n\nWeeks\nDates\nWhat happens\n\n\n\n\n1\n11-15 January\nProject brief, team charter, first meeting with the partner\n\n\n2-4\n18 January to 5 February\nLearn the platform, agree the outcome measures and data access\n\n\n5-6\n8-19 February\nDesign the experiment and write the analysis plan\n\n\n7-11\n22 February to 2 April\nRun the experiment (spring break 8-12 March)\n\n\n12-15\n5-26 April\nAnalyse the results, write the white paper, present at DataBlitz"
+  },
+  {
+    "objectID": "project.html#still-to-be-confirmed",
+    "href": "project.html#still-to-be-confirmed",
+    "title": "The project",
+    "section": "Still to be confirmed",
+    "text": "Still to be confirmed\n\nWhich engagement measures the partner can see and share (for example, logins, posts, replies or new connections)\nHow many members the group has, and how many of them are alumni and students\nHow the team will receive the data, and where it will be stored\nWhether the messages go out by email, as posts in the group, or both\n\nI will update this page as the partner confirms each point."
+  },
+  {
+    "objectID": "project.html#data-and-privacy",
+    "href": "project.html#data-and-privacy",
+    "title": "The project",
+    "section": "Data and privacy",
+    "text": "Data and privacy\nPartner data stays in a private repository or on Emory storage, never on this public site. The data and ethics section of the syllabus has the full rules."
+  },
+  {
     "objectID": "assignments.html",
     "href": "assignments.html",
     "title": "Assignments",
     "section": "",
-    "text": "The syllabus describes each assignment and its weight. Detailed instructions, rubrics and due dates will be posted here and on Canvas during the term.\n\n\n\nAssignment\nWho submits\nWeight\n\n\n\n\nWhite paper outline, draft and final sections\nIndividual\n15%\n\n\nDataBlitz presentation\nTeam\n10%\n\n\nPublic-facing communications (two pieces)\nIndividual\n8%\n\n\nReflections\nIndividual\n7%\n\n\nPartner progress reports and check-in presentation\nTeam\n5%\n\n\nProject contributions\nIndividual\n13%\n\n\nData product and documentation\nTeam\n5%\n\n\nPeer evaluations\nIndividual\n12%\n\n\n\nClass participation (15%) and the stakeholder grade (10%) complete the course grade.\n\n\n\n Back to top"
+    "text": "The syllabus describes each assignment and its weight. Detailed instructions, rubrics and due dates will be posted here and on Canvas during the term.\n\n\n\nAssignment\nWho submits\nWeight\n\n\n\n\nWhite paper outline, draft and final sections\nIndividual\n15%\n\n\nDataBlitz presentation\nTeam\n10%\n\n\nPublic-facing communications (two pieces)\nIndividual\n8%\n\n\nReflections\nIndividual\n7%\n\n\nPartner progress reports and check-in presentation\nTeam\n5%\n\n\nPre-registration (one-page analysis plan)\nTeam\n3%\n\n\nProject contributions\nIndividual\n13%\n\n\nData product and documentation\nTeam\n5%\n\n\nPeer evaluations\nIndividual\n12%\n\n\n\nClass participation (12%) and the stakeholder grade (10%) complete the course grade.\n\n\n\n Back to top"
   }
 ]

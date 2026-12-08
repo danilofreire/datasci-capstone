@@ -4,6 +4,7 @@ project:
   render:
     - index.qmd
     - syllabus-web.qmd
+    - project.qmd
     - lectures.qmd
     - assignments.qmd
     - LICENSE.qmd
@@ -29,6 +30,9 @@ website:
       - href: syllabus-web.qmd
         text: Syllabus
         icon: journal-text
+      - href: project.qmd
+        text: Project
+        icon: people
       - href: lectures.qmd
         text: Lectures
         icon: mortarboard

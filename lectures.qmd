@@ -16,6 +16,7 @@ The schedule may change during the term. Please contact me if anything is unclea
 ### 13 January 2027
 
 - Lecture 02: Managing a data science project with a partner (slides to come)
+- Team charter due Friday 15 January
 
 ## Week 2
 

@@ -11,8 +11,9 @@ The [syllabus](syllabus.html) describes each assignment and its weight. Detailed
 | Public-facing communications (two pieces) | Individual | 8% |
 | Reflections | Individual | 7% |
 | Partner progress reports and check-in presentation | Team | 5% |
+| Pre-registration (one-page analysis plan) | Team | 3% |
 | Project contributions | Individual | 13% |
 | Data product and documentation | Team | 5% |
 | Peer evaluations | Individual | 12% |
 
-Class participation (15%) and the stakeholder grade (10%) complete the course grade.
+Class participation (12%) and the stakeholder grade (10%) complete the course grade.

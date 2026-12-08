@@ -8,7 +8,7 @@ This section has one project and one team of up to 10 students. The course count
 
 Our partner is [Emory Advancement and Alumni Engagement](https://emory.edu/alumni/). The department has moved its community of students, alumni, faculty and staff from Slack to a new DSci group on [Emory Connect](https://connect.emory.edu/), a social network that runs on the PeopleGrove platform. The partner's goal is to **raise engagement in that group**: more members who join, post, reply, share resources and connect with each other.
 
-You will find out what drives engagement on the platform and test ways to increase it. A likely approach is a set of randomised experiments (A/B tests) that compare different messages, emails or posts sent to group members. The team will agree the exact questions, data and outcome measures with the partner in the first weeks of term. What the partner can share, and which experiments they will allow, is still to be confirmed.
+You will find out what drives engagement among the group's alumni and current students, and test one way to increase it. The team will run one randomised experiment (an A/B test), for example one that varies how a message is framed and who sends it. The partner's interns send the messages, and the team designs the experiment and analyses the results. The team will agree the exact question, data and outcome measures with the partner in the first weeks of term. What the partner can share is still to be confirmed. The [project page](https://danilofreire.github.io/datasci-capstone/project.html) has more details and a timeline.
 
 ## How the course works
 
@@ -22,6 +22,36 @@ I act as a facilitator and guide. Your team is responsible for:
 - Doing the research and reading the problem needs
 - Choosing the technical approach
 - Communicating with the partner through progress reports and a final presentation
+
+## Team charter
+
+In week 1 the team writes a short charter and submits it by Friday 15 January. It sets out:
+
+- Who holds each team role
+- When and how you meet outside class
+- Which channels you use, and how quickly you reply
+- How you make decisions and divide the work
+- How you resolve conflicts, and when you bring me in
+
+The charter is ungraded. You will revisit it before each peer evaluation and update it if needed.
+
+## Team roles
+
+Each of you holds one role for the whole term. The team chooses roles in the week-1 charter, and may make one swap at mid-term if a role is not working.
+
+| Role | Responsibilities |
+|:-----|:-----------------|
+| Project lead | Runs team meetings, keeps the plan and task list up to date, tracks deadlines |
+| Partner liaison | Is the team's single contact with the partner and its interns, schedules check-ins, records decisions and feedback |
+| Analysis lead | Leads the pre-registration, the experiment design and the code reviews |
+| White paper lead | Plans the white paper, sets section deadlines and merges the sections into one report |
+| Presentations lead | Leads the check-in and DataBlitz presentations, from the agenda to the slide design |
+
+If the team has more than five students, two people may share any role except partner liaison. A role adds to your work and does not replace it. Everyone writes code and white paper sections, and everyone writes their own reflections and public-facing pieces. Your work in your role counts towards your project contributions grade.
+
+The partner's interns manage the DSci group and send approved messages. They are not members of the team, and all requests to them go through the partner liaison.
+
+## Deliverables
 
 You will present the outcome and its materials (code, slides, codebook and white paper) to the partner and stakeholders as a practical data product. Everyone on the team must contribute equally. Expect to spend 9-12 hours a week on the course, including our two class meetings.
 
@@ -67,6 +97,8 @@ You will do individual and group work outside class, and the team will agree mos
 
 **Partner progress reports.** The partner expects regular updates. The team sends short written progress reports and runs the check-in meetings, then summarises the partner's feedback and how the team will respond to it.
 
+**Pre-registration.** Before any message goes out, the team writes a one-page analysis plan. It states the research question, the experimental conditions, how members are assigned to them, the primary outcome, the main comparison and how you will handle a small sample and missing data. You write it before you see any outcome data, and the partner and I approve it before the experiment starts. It counts as a team communication assignment. In the white paper, report and explain any departure from the plan.
+
 **Public-facing communications.** You will each produce two pieces for different audiences (the team may add more):
 
 1. A short memo, video or flyer that explains the problem and the main takeaways to a general, non-technical audience
@@ -81,8 +113,10 @@ Dates follow the [Spring 2027 academic calendar](https://registrar.emory.edu/_in
 | Date | Event |
 |:-----------------------------|:----------------------------------|
 | Monday 11 January | First class. Project brief |
+| Friday 15 January | Team charter due |
 | Monday 18 January | Martin Luther King Jr. Day, no class |
 | Thursday 21 January | Last day to change your schedule |
+| Friday 19 February (to be confirmed) | Pre-registration (one-page analysis plan) due. No message goes out before it is approved |
 | 8-12 March | Spring break, no class |
 | Thursday 18 March | Last day to change grading basis |
 | Friday 23 April (to be confirmed) | DataBlitz: final presentation to the partner |
@@ -91,18 +125,19 @@ Dates follow the [Spring 2027 academic calendar](https://registrar.emory.edu/_in
 
 # Grading and evaluation
 
-At least 40% of your grade comes from communication assignments. In this section the share is 45%.
+At least 40% of your grade comes from communication assignments. In this section the share is 48%.
 
 | Component | Who is graded | Weight |
 |:------------------------------------------------------|:-----------|-----:|
-| **Communication assignments** | | **45%** |
+| **Communication assignments** | | **48%** |
 | White paper (outline 3%, draft 4%, final sections 8%) | Individual | 15% |
 | DataBlitz presentation | Team | 10% |
 | Public-facing communications (two pieces) | Individual | 8% |
 | Reflections (short reflections 4%, final reflection 3%) | Individual | 7% |
 | Partner progress reports and check-in presentation | Team | 5% |
-| **Project work and teamwork** | | **55%** |
-| Active class participation | Individual | 15% |
+| Pre-registration (one-page analysis plan) | Team | 3% |
+| **Project work and teamwork** | | **52%** |
+| Active class participation | Individual | 12% |
 | Project contributions (leadership roles, code, code reviews) | Individual | 13% |
 | Quality of the data product and documentation | Team | 5% |
 | Stakeholder grade: response to feedback (5%) and partner evaluation (5%) | Team | 10% |
@@ -111,14 +146,15 @@ At least 40% of your grade comes from communication assignments. In this section
 
 I grade the individual components. The team components are graded on the deliverable as a whole, and the stakeholder grade is set by me together with the partner. Peer evaluations are completed by your teammates three times during the semester.
 
-# Working with partner data
+# Data and ethics
 
 The partner's data is about real people: Emory alumni, students and staff. The following rules apply throughout the course.
 
-- Store partner data only where the partner tells you to. Never commit it to GitHub, this course repository included
+- Keep partner data in the team's private repository or on Emory storage that the partner approves. It never goes on this public site or in the course repository
 - Share results only in aggregate. No names, emails or profile details in slides, papers or code outputs
+- Treat what the partner tells you as confidential. Internal figures, plans and documents stay within the team unless the partner agrees to share them
 - The partner must approve every message, email or post before it reaches members, including every version tested in an experiment
-- If anyone wants to publish the results beyond the partner and DataBlitz, we will first check with Emory's Institutional Review Board (to be confirmed)
+- Before any message goes out, I will ask Emory's Institutional Review Board (IRB) whether the experiment needs review. We will check with the IRB again if anyone wants to publish the results beyond the partner and DataBlitz
 
 # Course policies
 
