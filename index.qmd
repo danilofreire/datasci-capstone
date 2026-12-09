@@ -1,6 +1,6 @@
 ---
 title: "DATASCI 498RW - Quantitative Sciences Capstone"
-subtitle: "Emory University, Section 2, Spring 2027"
+subtitle: "Emory University, Spring 2027"
 title-block-banner: "#1B3A6B"
 title-block-banner-color: "white"
 ---

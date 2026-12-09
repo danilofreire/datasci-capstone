@@ -241,7 +241,7 @@ $if(author)$
 $endif$
 
 % Date
-\date{{Section 2, Spring 2027}}
+\date{{Spring 2027}}
 
 % Tightlist
 \providecommand{\tightlist}{%
